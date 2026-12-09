@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AzulaBots · RP sunucuları için Discord botları</title>
-<meta name="description" content="Türk RP ve FiveM sunucuları için Türkçe Discord botları: moderasyon, ticket, whitelist ve paketler. Kurulumu biz yapıyoruz, botlar 7/24 açık.">
+<meta name="description" content="Türk RP ve FiveM sunucuları için Türkçe Discord botları: moderasyon, ticket, whitelist, özel oda, çekiliş ve RP paketleri. Kurulumu biz yapıyoruz, botlar 7/24 açık.">
 <meta property="og:title" content="AzulaBots · RP sunucuları için Discord botları">
-<meta property="og:description" content="Moderasyon, ticket, whitelist ve RP paketleri. Kurulum bizden, botlar 7/24 açık.">
+<meta property="og:description" content="Moderasyon, HTML transcriptli ticket, çoklu whitelist başvurusu, özel oda ve çekiliş sistemleri tek pakette. Kurulum bizden, botlar 7/24 açık.">
 <meta name="theme-color" content="#06122A">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='a' x1='0' y1='1' x2='0' y2='0'%3E%3Cstop offset='0' stop-color='%230057FF'/%3E%3Cstop offset='.45' stop-color='%2300C8FF'/%3E%3Cstop offset='1' stop-color='%23C9FFFF'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M50 4C58 24 82 34 82 62C82 83 67 96 50 96C33 96 18 83 18 62C18 47 26 38 33 28C35 41 39 47 45 50C43 35 44 19 50 4Z' fill='url(%23a)'/%3E%3Cpath d='M50 38C56 51 67 57 67 72C67 85 59 91 50 91C41 91 33 85 33 72C33 62 41 56 43 47C45 53 47 55 50 56C49 50 48 44 50 38Z' fill='%23F2FFFF'/%3E%3Crect x='38.5' y='66' width='7' height='12' rx='3.5' fill='%2306204A'/%3E%3Crect x='54.5' y='66' width='7' height='12' rx='3.5' fill='%2306204A'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -51,7 +51,7 @@ nav .btn{min-height:42px;padding:0 16px}
 .top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:center}
 .hero h1{font-size:clamp(38px,5.6vw,68px);max-width:15ch}
 .hero h1 span{display:block;color:var(--core)}
-.lead{font-size:18px;color:var(--mute);max-width:56ch;margin-top:18px}
+.lead{font-size:18px;color:var(--mute);max-width:58ch;margin-top:18px}
 .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
 .facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:22px;color:var(--mute);font-size:15px;padding:0;list-style:none}
 .facts li::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--ok);margin-right:8px;vertical-align:1px}
@@ -205,6 +205,8 @@ footer .tiny{font-size:13px;color:#5F7BA8;margin-top:8px;max-width:60ch}
 <symbol id="i-coin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 7v10M10 11l5-2M10 14l5-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
 <symbol id="i-tr" viewBox="0 0 24 24"><circle cx="10" cy="12" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M17 9l1 2 2 .3-1.5 1.4.4 2.1-1.9-1-1.9 1 .4-2.1L14 11.3l2-.3z" fill="currentColor"/></symbol>
 <symbol id="i-loop" viewBox="0 0 24 24"><path d="M20 12a8 8 0 01-14 5M4 12a8 8 0 0114-5M18 3v4h-4M6 21v-4h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-voice" viewBox="0 0 24 24"><path d="M12 4a3 3 0 00-3 3v5a3 3 0 006 0V7a3 3 0 00-3-3z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M19 11a7 7 0 01-14 0M12 18v3M8 21h8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+<symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 12v8h14v-8M12 8v12M12 8H8.5a2.5 2.5 0 110-5C11 3 12 8 12 8zm0 0h3.5a2.5 2.5 0 100-5C13 3 12 8 12 8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
 </defs>
 </svg>
 
@@ -218,9 +220,9 @@ footer .tiny{font-size:13px;color:#5F7BA8;margin-top:8px;max-width:60ch}
   <div class="top">
     <div>
       <h1>Türk RP sunucuları için <span>Discord botları</span></h1>
-      <p class="lead">Moderasyon, ticket ve whitelist botları; Türkçe, FiveM topluluklarına göre hazırlanmış. Kurulumu biz yapıyoruz, botlar kendi sunucumuzda 7/24 çalışıyor.</p>
+      <p class="lead">Moderasyon, HTML transcriptli ticket, çoklu whitelist başvurusu, özel oda ve çekiliş sistemleri; Türkçe, FiveM topluluklarına göre hazırlanmış. Kurulumu biz yapıyoruz, botlar kendi sunucumuzda 7/24 çalışıyor.</p>
       <div class="cta"><a class="btn p" href="#urunler">Ürünleri incele</a><a class="btn g dc" href="https://discord.gg/nB8mu66CQU">Discord'da ticket aç</a></div>
-      <ul class="facts"><li>Aylık 250 ₺'den başlayan fiyatlar</li><li>Kurulum bizden</li><li>12 aylıkta %20 indirim</li></ul>
+      <ul class="facts"><li>5 modül tek pakette</li><li>Kurulum bizden</li><li>12 aylıkta %20 indirim</li></ul>
     </div>
     <svg class="mascot" viewBox="14 0 72 100" role="img" aria-label="AzulaBots alev maskotu"><use href="#flame"/></svg>
   </div>
@@ -231,7 +233,8 @@ footer .tiny{font-size:13px;color:#5F7BA8;margin-top:8px;max-width:60ch}
       <div class="cat">AzulaBot kanalları</div>
       <button class="ch" role="tab" data-d="mod" aria-selected="true"><i>#</i>mod-log<em>Moderasyon</em></button>
       <button class="ch" role="tab" data-d="ticket" aria-selected="false"><i>#</i>ticket-0042<em>Ticket</em></button>
-      <button class="ch" role="tab" data-d="wl" aria-selected="false"><i>#</i>whitelist-inceleme<em>Whitelist</em></button>
+      <button class="ch" role="tab" data-d="wl" aria-selected="false"><i>#</i>whitelist-inceleme<em>Başvuru</em></button>
+      <button class="ch" role="tab" data-d="voice" aria-selected="false"><i>🔊</i>özel-oda<em>Temp Voice</em></button>
     </div>
     <div class="chat">
       <div class="chhead" id="chhead"><span>#</span>mod-log</div>
@@ -245,7 +248,7 @@ footer .tiny{font-size:13px;color:#5F7BA8;margin-top:8px;max-width:60ch}
   <h2>Neden AzulaBots?</h2>
   <div class="grid3">
     <div class="pt"><div class="ico"><svg><use href="#i-tr"/></svg></div><h3>Türk RP sunucuları için yapıldı</h3><p>Her komut, her mesaj Türkçe. RP ve FiveM topluluklarının ihtiyacına göre tasarlandı.</p></div>
-    <div class="pt"><div class="ico"><svg><use href="#i-coin"/></svg></div><h3>Uygun fiyat</h3><p>Piyasadaki benzer hizmetlerden daha uygun fiyatlarla çalışıyoruz. İhtiyacın kadar öde: tek bot al ya da paketle tasarruf et.</p></div>
+    <div class="pt"><div class="ico"><svg><use href="#i-coin"/></svg></div><h3>Uygun fiyat</h3><p>Piyasadaki benzer hizmetlerden daha uygun fiyatlarla çalışıyoruz. İhtiyacın kadar öde: tek bot al ya da 5 modüllü paketle tasarruf et.</p></div>
     <div class="pt"><div class="ico"><svg><use href="#i-bolt"/></svg></div><h3>Hızlı kurulum</h3><p>Ödemeden sonra botu sunucuna biz ekler, ayarlarını biz yaparız. Sen sadece yetki verirsin.</p></div>
     <div class="pt"><div class="ico"><svg><use href="#i-clock"/></svg></div><h3>7/24 aktif</h3><p>Botlar kendi sunucumuzda kesintisiz çalışır. Bilgisayarını açık tutman gerekmez.</p></div>
     <div class="pt"><div class="ico"><svg><use href="#i-chat"/></svg></div><h3>Birebir destek</h3><p>Her sorun için ticket açarsın, yetkilimiz seninle ilgilenir. Özel komut ve metin isteklerini de ekleriz.</p></div>
@@ -299,7 +302,7 @@ footer .tiny{font-size:13px;color:#5F7BA8;margin-top:8px;max-width:60ch}
 </div></section>
 
 <section class="band final"><div class="wrap">
-  <div><h2>Sunucunu bugün toparla</h2><p>RP Başlangıç Paketi ile moderasyon, ticket ve whitelist aylık 700 ₺.</p></div>
+  <div><h2>Sunucunu bugün toparla</h2><p>RP Başlangıç Paketi ile 5 tam modül (Moderasyon, Ticket, Whitelist, Özel Oda ve Çekiliş) aylık sadece 700 ₺.</p></div>
   <a class="btn dc" href="https://discord.gg/nB8mu66CQU">Discord'da ticket aç</a>
 </div></section>
 
@@ -323,21 +326,27 @@ const P = [
  {id:'moderasyon',c:'bot',i:'shield',n:'Moderasyon Botu',p:490,on:1,s:'Ban, susturma, uyarı geçmişi, otomatik moderasyon ve log kanalı.',
   f:['/ban, /unban ve /at ile sebep kayıtlı ceza','/sustur ile süreli susturma: 30s, 10dk, 2sa, 3g','/uyar ve uyarı geçmişi; uyarı eşiği dolunca otomatik susturma (varsayılan 3 uyarıda 60 dakika)','Otomatik moderasyon: spam, davet bağlantısı, link, aşırı büyük harf, toplu etiket, yasaklı kelime','Silinen ve düzenlenen mesajların logu','/temizle ile tek seferde 100 mesaja kadar silme'],
   k:[['/ban · /unban','Yasaklar, yasağı kaldırır'],['/at','Sunucudan atar'],['/sustur · /susturma-kaldir','Süreli susturur, susturmayı kaldırır'],['/uyar · /uyarilar','Uyarı verir; geçmişi listeler, siler, sıfırlar'],['/temizle','Son 100 mesaja kadar siler'],['/ayar','Log kanalı, otomatik moderasyon kuralları, uyarı eşiği, yasaklı kelimeler']],d:'mod'},
- {id:'ticket',c:'bot',i:'ticket',n:'Ticket Botu',p:250,on:1,s:'Konulu ticket paneli, konuşma kaydı ve yetkili rolü.',
-  f:['Konulu panel: Destek, Şikayet, Bağış gibi konular açılır menüde','Her ticket için yalnızca oyuncunun ve yetkililerin gördüğü özel kanal','Üstlen düğmesi: kimin ilgilendiği kanala yazılır','Video ekle: bağlantı önizlemeli kart olarak düşer, dosya boyutu sınırına takılmaz','Oyuncu kapat ve Yetkili kapat; kapatma sebebi oyuncuya iletilir','Konuşma kaydı (.txt) log kanalına ve ticketı açana gönderilir','Kişi başı açık ticket sınırı'],
-  k:[['/ticket kur','Kategori, yetkili rolü ve kişi başı sınırı ayarlar'],['/ticket konu-ekle · konu-sil · konular','Panel konularını düzenler'],['/ticket panel','Paneli bir kanala gönderir'],['/ticket ekle · cikar','Tickete kişi ekler, çıkarır'],['/ticket kapat','Ticketı sebebiyle kapatır']],d:'ticket'},
- {id:'whitelist',c:'bot',i:'list',n:'Whitelist ve Karakter Kayıt Botu',p:350,on:1,s:'Başvuru formu, mülakat ve onaylanan oyuncuya otomatik rol.',
-  f:['Düzenlenebilir başvuru formu (en fazla 5 soru, uzun cevap alanı)','Başvurular inceleme kanalına Onayla, Mülakata çağır, Reddet düğmeleriyle düşer','Onayda rol verilir, kayıtsız rolü alınır','Karakter kartı ayrı kanalda paylaşılır','İstersen sunucu ismi karakter adına çevrilir','Ret sebebi oyuncuya özel mesajla gider; bekleme süresi dolmadan yeniden başvuramaz'],
-  k:[['/whitelist kur','Kanallar, roller, bekleme süresi, isim değiştirme'],['/whitelist soru-ekle · soru-sil · sorular · soru-sifirla','Form sorularını düzenler'],['/whitelist mulakat-mesaji','Mülakata çağrılan kişiye gidecek mesaj'],['/whitelist panel','Başvuru panelini gönderir'],['/whitelist durum','Bir kişinin son başvurusunu gösterir']],d:'wl'},
+ {id:'ticket',c:'bot',i:'ticket',n:'Ticket Botu',p:250,on:1,s:'Konulu ticket paneli, HTML görsel döküm, 1–5 yıldız puanlama ve SLA uyarısı.',
+  f:['Konulu panel: Destek, Şikayet, Bağış gibi konular açılır menüde','HTML görsel konuşma dökümü (ticket-xxxx.html): tarayıcıda açılan şık Discord arayüzlü log','Kapanış sonrası 1–5 yıldız yetkili değerlendirme sistemi ve /yetkili-istatistik performans tablosu','15 dakikalık SLA zaman aşımı uyarısı: cevapsız kalan taleplerde yetkililere otomatik bildirim','Üstlen düğmesi ve Video ekle kartı: bağlantı önizlemeli kart olarak düşer','Oyuncu kapat ve Yetkili kapat; kapatma sebebi oyuncuya iletilir'],
+  k:[['/ticket kur','Kategori, yetkili rolü ve kişi başı sınırı ayarlar'],['/ticket konu-ekle · konu-sil · konular','Panel konularını düzenler'],['/ticket panel','Paneli bir kanala gönderir'],['/yetkili-istatistik','Yetkililerin çözdüğü ticket sayısını ve yıldız ortalamasını gösterir'],['/ticket ekle · cikar · kapat','Tickete kişi ekler, çıkarır veya sebebiyle kapatır']],d:'ticket'},
+ {id:'whitelist',c:'bot',i:'list',n:'Whitelist ve Çoklu Başvuru Botu',p:350,on:1,s:'Whitelist, LSPD, EMS, Çete ve Yetkili başvuru formları, mülakat odası bildirimi ve otomatik rol.',
+  f:['Çoklu başvuru merkezi (/basvuru-kur): Whitelist, LSPD, EMS, Çete/Ekip ve Yetkili Alım formları tek panelde','Mülakat Bekleme Odası otomasyonu: oyuncu bekleme ses kanalına girince yetkililere başvuru özeti düşer','Düzenlenebilir özel soru formları (en fazla 5 soru, uzun cevap alanı)','Onayda otomatik rol verilir, kayıtsız rolü alınır ve karakter kartı paylaşılır','İstersen sunucu ismi karakter adına çevrilir','Ret sebebi oyuncuya özel mesajla gider; bekleme süresi dolmadan yeniden başvuramaz'],
+  k:[['/whitelist kur','Kanallar, roller, bekleme süresi, isim değiştirme'],['/basvuru-kur','Whitelist, LSPD, EMS, Çete ve Yetkili çoklu başvuru panelini kurar'],['/whitelist soru-ekle · soru-sil · sorular','Form sorularını düzenler'],['/whitelist mulakat-mesaji','Mülakata çağrılan kişiye gidecek mesaj'],['/whitelist panel · durum','Başvuru panelini gönderir; kişinin son başvurusunu gösterir']],d:'wl'},
+ {id:'tempvoice',c:'bot',i:'voice',n:'Özel Oda (Temp Voice) Sistemi',p:200,on:1,s:'"Oda Oluştur" kanalına giren oyuncuya otomatik özel ses odası ve kontrol paneli.',
+  f:['Belirlenen "Oda Oluştur" ses kanalına girildiğinde oyuncunun adına özel ses odası açılır','Oda içine otomatik kontrol paneli gönderilir: Kilitle, Kilidi Aç, Kişi Limiti Koy ve İsim Değiştir','Yalnızca oda sahibi kendi odasının ayarlarını değiştirebilir','Odadaki son kişi çıktığında kanal otomatik olarak silinir, sunucuda kanal kalabalığı oluşmaz'],
+  k:[['/ozel-oda-kur','Oda Oluştur ses kanalını ve özel odaların açılacağı kategoriyi ayarlar']],d:'voice'},
+ {id:'cekilis',c:'bot',i:'gift',n:'Çekiliş & Davet Takip Sistemi',p:200,on:1,s:'Tek tıkla katılımlı süreli çekilişler ve sunucu davet liderlik tablosu.',
+  f:['Buton katılımlı süreli çekilişler; anlık katılımcı sayacı ve süre bitiminde otomatik kazanan seçimi','Sunucuya katılan üyelerin hangi davet bağlantısıyla geldiğini otomatik takip etme','Açılış ve davet etkinlikleri için ilk 10 davetçi liderlik tablosu'],
+  k:[['/cekilis baslat','Ödül, süre (dakika) ve kazanan sayısını belirleyerek çekiliş başlatır'],['/cekilis davetlerim','Kişinin toplam geçerli davet sayısını gösterir'],['/cekilis davet-siralama','En çok üye davet eden ilk 10 kişiyi listeler']]},
  {id:'guard',c:'bot',i:'shield',n:'Guard Botu',p:400,s:'İzinsiz kanal ve rol silmeye, baskına karşı koruma.',f:['İzinsiz kanal ve rol silmeyi engeller','Baskın (raid) koruması','Yetkiyi kötüye kullananın yetkisini otomatik geri alır']},
  {id:'ekip',c:'bot',i:'list',n:'Ekip ve Birlik Sistemi',p:300,s:'Aile, çete ve legal birimler için üyelik, rütbe ve kadro yönetimi.',f:['Aile, çete ve legal birimler için ayrı ekipler','Üyelik ve rütbe yönetimi','Güncel kadro listesi']},
  {id:'mesai',c:'bot',i:'clock',n:'Mesai Sistemi',p:300,s:'Mesai giriş ve çıkışı, haftalık süre raporu, eksik mesai uyarısı.',f:['Düğmeyle mesai giriş ve çıkışı','Haftalık mesai süresi raporu','Eksik mesai uyarısı']},
  {id:'ekonomi',c:'bot',i:'coin',n:'RP Ekonomi ve Envanter Botu',p:400,s:'Discord içi para, maaş, eşya envanteri ve dükkan.',f:['Discord içi para ve maaş','Eşya envanteri','Dükkan sistemi']},
  {id:'etkinlik',c:'bot',i:'clock',n:'Etkinlik ve Duyuru Botu',p:200,s:'Etkinlik takvimi, katılım listesi, otomatik hatırlatma.',f:['Etkinlik takvimi','Katılım listesi','Otomatik hatırlatma']},
- {id:'rp-baslangic',c:'paket',i:'box',n:'RP Başlangıç Paketi',p:700,on:1,t:1090,inc:['moderasyon','ticket','whitelist'],s:'Moderasyon, Ticket ve Whitelist bir arada. Yeni açılan RP sunucusu için her şey.',f:['Moderasyon Botu: ban, susturma, uyarı, otomatik moderasyon, log','Ticket Botu: konulu panel, konuşma kaydı, video ekleme','Whitelist Botu: başvuru formu, mülakat, otomatik rol ve karakter kartı','Üç modül tek botta, tek ayar menüsünde']},
+ {id:'rp-baslangic',c:'paket',i:'box',n:'RP Başlangıç Paketi (5 Modül)',p:700,on:1,t:1490,inc:['moderasyon','ticket','whitelist','tempvoice','cekilis'],s:'Moderasyon, Ticket, Whitelist, Özel Oda ve Çekiliş bir arada. Yeni açılan RP sunucusu için eksiksiz altyapı.',f:['Moderasyon Botu: ban, susturma, uyarı, otomatik moderasyon, log','Ticket Botu: HTML konuşma dökümü, 1–5 yıldız puanlama, /yetkili-istatistik, 15 dk SLA uyarısı','Whitelist & Çoklu Başvuru: Whitelist, LSPD, EMS, Çete, Yetkili formları ve mülakat odası bildirimi','Özel Oda (Temp Voice): otomatik geçici ses odaları ve kontrol paneli','Çekiliş & Davet Takip: süreli çekilişler ve davet liderlik tablosu','Beş modül tek botta, tek ayar menüsünde']},
  {id:'ekip-paketi',c:'paket',i:'box',n:'Ekip Paketi',p:450,t:600,inc:['ekip','mesai'],s:'Ekip ve Birlik Sistemi ile Mesai Sistemi bir arada.',f:['Ekip ve Birlik Sistemi','Mesai Sistemi']},
  {id:'legal-paketi',c:'paket',i:'box',n:'Legal Paketi',p:450,t:600,inc:['ekip','mesai'],s:'Ekip ve Birlik ile Mesai; polis ve EMS için hazır rütbe şablonlarıyla.',f:['Ekip ve Birlik Sistemi','Mesai Sistemi','Polis ve EMS için hazır rütbe şablonları']},
- {id:'rp-full',c:'paket',i:'box',n:'RP Full Paket',p:1150,t:2690,inc:['moderasyon','guard','ticket','ekip','mesai','whitelist','ekonomi','etkinlik'],s:'Bütün botlarımız tek pakette.',f:['Sekiz botun hepsi','Tek tek almaya göre en büyük indirim']},
+ {id:'rp-full',c:'paket',i:'box',n:'RP Full Paket',p:1150,t:3090,inc:['moderasyon','ticket','whitelist','tempvoice','cekilis','guard','ekip','mesai','ekonomi','etkinlik'],s:'Bütün botlarımız ve modüllerimiz tek pakette.',f:['On modülün hepsi bir arada','Tek tek almaya göre en büyük indirim']},
  {id:'tanitim-sitesi',c:'site',i:'globe',n:'Tanıtım Sitesi',p:250,k0:600,s:'Tek sayfa: sunucu tanıtımı, kurallar, başvuru bağlantısı.',f:['Sunucunun tanıtım sayfası','Kurallar bölümü','Başvuru ve Discord bağlantısı']},
  {id:'bagis-sitesi',c:'site',i:'globe',n:'Bağış Sitesi',p:650,k0:1500,s:'Bağış paketleri, ödeme sonrası otomatik Discord rolü.',f:['Bağış paketleri sayfası','Ödemeden sonra otomatik Discord rolü']},
  {id:'full-site',c:'site',i:'globe',n:'Full Site',p:900,k0:1800,s:'Tanıtım + bağış + Discord girişli yetkili paneli.',f:['Tanıtım sayfası','Bağış sistemi','Discord ile giriş yapılan yetkili paneli']},
@@ -390,7 +399,7 @@ renderCards();
 // paket karşılaştırma
 const packs = P.filter(x => x.c === 'paket'), bots = P.filter(x => x.c === 'bot');
 document.getElementById('cmp').innerHTML =
-  `<thead><tr><th>Bot</th>${packs.map(p => `<th>${p.n}<small>${p.on ? 'Satışta' : 'Yakında'}</small></th>`).join('')}</tr></thead><tbody>` +
+  `<thead><tr><th>Bot / Modül</th>${packs.map(p => `<th>${p.n}<small>${p.on ? 'Satışta' : 'Yakında'}</small></th>`).join('')}</tr></thead><tbody>` +
   bots.map(b => `<tr><td>${b.n}${b.on ? '' : ' <span class="small">(yakında)</span>'}</td>${packs.map(p => p.inc.includes(b.id) ? '<td class="y">✓</td>' : '<td class="n">–</td>').join('')}</tr>`).join('') +
   `<tr><td>Polis ve EMS rütbe şablonları</td>${packs.map(p => p.id === 'legal-paketi' ? '<td class="y">✓</td>' : '<td class="n">–</td>').join('')}</tr>` +
   `<tr class="hl"><td>Tek tek alırsan</td>${packs.map(p => `<td><s>${tl(p.t)}</s></td>`).join('')}</tr>` +
@@ -452,13 +461,15 @@ const DEMO = {
  ticket: {h: 'ticket-0042', m: [
   `${BOT}<div>${who('AzulaBot',1,'Bugün 19:02')}<div class="emb"><b>Ticket açıldı: Şikayet</b><div class="txt">@Elif, sorununu ya da talebini ayrıntılı yaz. Bir yetkili kısa süre içinde ilgilenecek.</div><div class="dbtn"><span class="b">Üstlen</span><span>Video ekle</span><span>Oyuncu kapat</span><span class="rd">Yetkili kapat</span></div></div></div>`,
   `${av('E','#FF8FB1')}<div>${who('Elif',0,'Bugün 19:03')}<div class="txt">Legion'da biri arabamı sebepsiz patlattı, video ekliyorum.</div></div>`,
-  `${BOT}<div>${who('AzulaBot',1,'Bugün 19:03')}<div class="emb"><b>Video eklendi</b><div class="txt">youtu.be/… · “Legion meydanı, 18:55 civarı”</div></div></div>`,
   `${BOT}<div>${who('AzulaBot',1,'Bugün 19:05')}<div class="emb g"><b>@Mert bu ticketı üstlendi</b></div></div>`,
-  `${BOT}<div>${who('AzulaBot',1,'Bugün 19:21')}<div class="emb"><b>Ticket kapatıldı</b><div class="txt">Sebep: Oyuncu uyarıldı. Konuşma kaydı (ticket-0042.txt) log kanalına ve @Elif'e gönderildi.</div></div></div>`]},
+  `${BOT}<div>${who('AzulaBot',1,'Bugün 19:21')}<div class="emb"><b>Ticket kapatıldı</b><div class="txt">HTML konuşma kaydı (ticket-0042.html) log kanalına ve @Elif'e gönderildi. Yetkili hizmetine <b>5/5 ⭐</b> puan verildi.</div></div></div>`]},
  wl: {h: 'whitelist-inceleme', m: [
-  `${BOT}<div>${who('AzulaBot',1,'Bugün 17:40')}<div class="emb"><b>Yeni whitelist başvurusu: @Arda</b><div class="kv"><div><span>Karakter adı</span>Ali Demir</div><div><span>Karakter yaşı</span>27</div><div><span>RP tecrübesi</span>2 yıl</div></div><div class="txt" style="margin-top:8px"><span class="small">Karakter hikayesi</span><br>İzmir'den şehre yeni taşınan bir taksi şoförü…</div><div class="dbtn"><span class="gr">Onayla</span><span class="b">Mülakata çağır</span><span class="rd">Reddet</span></div></div></div>`,
-  `${BOT}<div>${who('AzulaBot',1,'Bugün 17:52')}<div class="emb g"><b>Başvuru onaylandı</b><div class="txt">@Selin onayladı. Whitelist rolü verildi, Kayıtsız rolü alındı, sunucu ismi “Ali Demir” yapıldı.</div></div></div>`,
-  `${BOT}<div>${who('AzulaBot',1,'Bugün 17:52')}<div class="emb"><b>Karakter kartı · Ali Demir</b><div class="kv"><div><span>Oyuncu</span>@Arda</div><div><span>Yaş</span>27</div><div><span>Meslek</span>Taksi şoförü</div></div></div></div>`]}
+  `${BOT}<div>${who('AzulaBot',1,'Bugün 17:40')}<div class="emb"><b>Yeni LSPD Başvurusu: @Arda</b><div class="kv"><div><span>Karakter adı</span>Ali Demir</div><div><span>Aktiflik</span>4-5 Saat</div><div><span>PD Tecrübesi</span>2 yıl LSPD</div></div><div class="dbtn"><span class="gr">Onayla</span><span class="b">Mülakata çağır</span><span class="rd">Reddet</span></div></div></div>`,
+  `${BOT}<div>${who('AzulaBot',1,'Bugün 17:48')}<div class="emb"><b>🎙️ Mülakat Bekleme Odasına Oyuncu Geldi!</b><div class="txt">@Arda bekleme odasına girdi, başvuru özeti yetkililere iletildi.</div></div></div>`,
+  `${BOT}<div>${who('AzulaBot',1,'Bugün 17:52')}<div class="emb g"><b>Başvuru onaylandı</b><div class="txt">@Selin onayladı. Whitelist rolü verildi, Kayıtsız rolü alındı, sunucu ismi “Ali Demir” yapıldı.</div></div></div>`]},
+ voice: {h: '🔊 Ali Demir', m: [
+  `${BOT}<div>${who('AzulaBot',1,'Bugün 20:10')}<div class="emb"><b>🔊 Özel Ses Odası Kontrol Paneli</b><div class="txt">Oda Sahibi: @Arda<br>Aşağıdaki butonlarla odanı yönetebilirsin:</div><div class="dbtn"><span class="rd">🔒 Kilitle</span><span class="gr">🔓 Kilidi Aç</span><span class="b">👥 Limit Koy</span><span>✏️ İsim Değiştir</span></div></div></div>`,
+  `${av('A','#7DF9FF')}<div>${who('Arda',0,'Bugün 20:11')}<div class="txt">Oda limitini 4 kişi olarak ayarladı ve odayı kilitledi.</div></div>`]}
 };
 const msgs = document.getElementById('msgs'), chhead = document.getElementById('chhead');
 const showDemo = k => {
