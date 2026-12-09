@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AzulaBots · RP sunucuları için Discord botları</title>
-<meta name="description" content="Türk RP ve FiveM sunucuları için Türkçe Discord botları: moderasyon, ticket, whitelist, özel oda, çekiliş, guard & backup ve RP paketleri. Kurulumu biz yapıyoruz, botlar 7/24 açık.">
+<meta name="description" content="Türk RP ve FiveM sunucuları için Türkçe Discord botları: moderasyon, ticket, whitelist, özel oda, çekiliş, guard & backup, RP ekonomi ve RP paketleri. Kurulumu biz yapıyoruz, botlar 7/24 açık.">
 <meta property="og:title" content="AzulaBots · RP sunucuları için Discord botları">
-<meta property="og:description" content="Moderasyon, HTML transcriptli ticket, çoklu whitelist başvurusu, özel oda, çekiliş ve Guard & Backup sistemleri tek pakette. Kurulum bizden, botlar 7/24 açık.">
+<meta property="og:description" content="Moderasyon, HTML transcriptli ticket, çoklu whitelist başvurusu, özel oda, çekiliş, Guard & Backup ve RP Ekonomi sistemleri tek pakette. Kurulum bizden, botlar 7/24 açık.">
 <meta name="theme-color" content="#06122A">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='a' x1='0' y1='1' x2='0' y2='0'%3E%3Cstop offset='0' stop-color='%230057FF'/%3E%3Cstop offset='.45' stop-color='%2300C8FF'/%3E%3Cstop offset='1' stop-color='%23C9FFFF'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M50 4C58 24 82 34 82 62C82 83 67 96 50 96C33 96 18 83 18 62C18 47 26 38 33 28C35 41 39 47 45 50C43 35 44 19 50 4Z' fill='url(%23a)'/%3E%3Cpath d='M50 38C56 51 67 57 67 72C67 85 59 91 50 91C41 91 33 85 33 72C33 62 41 56 43 47C45 53 47 55 50 56C49 50 48 44 50 38Z' fill='%23F2FFFF'/%3E%3Crect x='38.5' y='66' width='7' height='12' rx='3.5' fill='%2306204A'/%3E%3Crect x='54.5' y='66' width='7' height='12' rx='3.5' fill='%2306204A'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -220,9 +220,9 @@ footer .tiny{font-size:13px;color:#5F7BA8;margin-top:8px;max-width:60ch}
   <div class="top">
     <div>
       <h1>Türk RP sunucuları için <span>Discord botları</span></h1>
-      <p class="lead">Moderasyon, HTML transcriptli ticket, çoklu whitelist başvurusu, özel oda, çekiliş ve Guard &amp; Backup sistemleri; Türkçe, FiveM topluluklarına göre hazırlanmış. Kurulumu biz yapıyoruz, botlar kendi sunucumuzda 7/24 çalışıyor.</p>
+      <p class="lead">Moderasyon, HTML transcriptli ticket, çoklu whitelist başvurusu, özel oda, çekiliş, Guard &amp; Backup ve RP Ekonomi sistemleri; Türkçe, FiveM topluluklarına göre hazırlanmış. Kurulumu biz yapıyoruz, botlar kendi sunucumuzda 7/24 çalışıyor.</p>
       <div class="cta"><a class="btn p" href="#urunler">Ürünleri incele</a><a class="btn g dc" href="https://discord.gg/nB8mu66CQU">Discord'da ticket aç</a></div>
-      <ul class="facts"><li>5 modül tek pakette</li><li>Guard &amp; Backup aktif</li><li>12 aylıkta %20 indirim</li></ul>
+      <ul class="facts"><li>5 modül tek pakette</li><li>Guard &amp; RP Ekonomi aktif</li><li>12 aylıkta %20 indirim</li></ul>
     </div>
     <svg class="mascot" viewBox="14 0 72 100" role="img" aria-label="AzulaBots alev maskotu"><use href="#flame"/></svg>
   </div>
@@ -236,6 +236,7 @@ footer .tiny{font-size:13px;color:#5F7BA8;margin-top:8px;max-width:60ch}
       <button class="ch" role="tab" data-d="wl" aria-selected="false"><i>#</i>whitelist-inceleme<em>Başvuru</em></button>
       <button class="ch" role="tab" data-d="voice" aria-selected="false"><i>🔊</i>özel-oda<em>Temp Voice</em></button>
       <button class="ch" role="tab" data-d="guard" aria-selected="false"><i>#</i>guard-log<em>Guard</em></button>
+      <button class="ch" role="tab" data-d="eco" aria-selected="false"><i>#</i>ekonomi-banka<em>Ekonomi</em></button>
     </div>
     <div class="chat">
       <div class="chhead" id="chhead"><span>#</span>mod-log</div>
@@ -342,9 +343,11 @@ const P = [
  {id:'guard',c:'bot',i:'shield',n:'Guard & Backup Koruma Botu',p:400,on:1,s:'Kanal, rol, özel URL, webhook ve bot koruması; güncel & kalıcı backup ile tek komutla geri kurulum.',
   f:['Gerçek zamanlı sunucu koruması: izinsiz kanal, kategori ve rol silme/açma/düzenleme işlemlerini anında geri alır','Özel URL (vanity URL), sunucu adı, ikon, webhook, sağ tık ban ve izinsiz bot ekleme saldırılarını engeller','Yetkiyi kötüye kullanan yetkilinin tüm rollerini otomatik geri alır ve log kanalına bildirir','Güncel Backup (/backup) ve tekrar alınana kadar silinmeyen Kalıcı Backup (/kalici-backup) sistemi','Tek komutla silinen rolü üyeleriyle birlikte (/rol-kur) veya tüm kategorileri/kanalları (/kanal-kur-sunucu) geri yükleme','Sunucu sahibine özel güvenli liste (/guvenli), izinli link (/guvenli-link) ve kanal bazlı Chat Safe muafiyeti'],
   k:[['/guard kur · kapat · durum','Guard koruma sistemini aktif eder, log kanalını ayarlar ve ilk yedeği alır'],['/backup · /backup-goster · /guncel-backup-kur','Güncel sunucu yedeği alır, detaylarını gösterir ve eksik rol/kanalları kurar'],['/kalici-backup · /kalici-backup-goster · /kalici-backup-kur','Silinmeyen kalıcı yedek alır ve sunucuyu kalıcı yedekten geri yükler'],['/rol-kur · /rol-kur-sunucu','Yedekten tek bir rolü (üyeleriyle) veya tüm rolleri geri kurar'],['/kanal-kur · /kanal-kur-kalici · /kanal-kur-sunucu','Güncel veya kalıcı yedekten kanal ve kategorileri izinleriyle kurar'],['/guvenli · /guvenli-bilgilendirme','Güvenli listeye kişi/rol ekler, çıkarır ve kuralları görüntüler'],['/guvenli-link · /chat-safe','Reklam koruması için izinli alan adlarını ve muaf kanalları yönetir']],d:'guard'},
+ {id:'ekonomi',c:'bot',i:'coin',n:'RP Ekonomi ve Envanter Botu',p:400,on:1,s:'Nakit/banka bakiyesi, saatlik/günlük rol maaşları, eşya dükkanı, oyuncu envanteri ve FiveM köprüsü.',
+  f:['Nakit ve banka hesap yönetimi (/bakiye, /para-yatir, /para-cek) ile oyuncular arası güvenli banka transferi (/para-gonder)','LSPD, EMS, Çete ve VIP rolleri için saatlik veya günlük otomatik maaş tanımlama (/maas-ayarla, /maas-al) ve günlük ödül (/gunluk)','Yönetilebilir eşya dükkanı (/dukkan-ekle, /dukkan-sil): fiyat, stok sınırı ve kullanıldığında otomatik rol verme özelliği','Oyuncu envanteri (/envanter, /kullan) ve sunucu geneli zenginler liderlik tablosu (/zenginler)','FiveM QBCore & ESX API köprüsü: /oyuna-aktar ve /oyuna-esya-gonder ile Discord\'daki para ve eşyaları oyun içi karaktere gönderme'],
+  k:[['/ekonomi-ayar','Para birimi simgesi, başlangıç nakit/banka bakiyesi, günlük ödül ve log kanalını ayarlar'],['/bakiye · /para-yatir · /para-cek · /para-gonder','Hesap bakiyesini görüntüler, nakit-banka arası işlem ve oyuncular arası havale yapar'],['/maas-ayarla · /maas-al · /gunluk','Rollere saatlik/günlük maaş tanımlar, biriken maaşları ve günlük ödülü çeker'],['/dukkan · /dukkan-ekle · /dukkan-sil','Eşya dükkanını listeler, fiyatlı ve stoklu ürünler ekler veya kaldırır'],['/satin-al · /envanter · /kullan','Dükkandan eşya satın alır, çantayı görüntüler ve eşyaları kullanır'],['/ekonomi-yonet · /zenginler','Yetkili bakiye düzenleme işlemleri ve sunucu zenginler sıralaması']],d:'eco'},
  {id:'ekip',c:'bot',i:'list',n:'Ekip ve Birlik Sistemi',p:300,s:'Aile, çete ve legal birimler için üyelik, rütbe ve kadro yönetimi.',f:['Aile, çete ve legal birimler için ayrı ekipler','Üyelik ve rütbe yönetimi','Güncel kadro listesi']},
  {id:'mesai',c:'bot',i:'clock',n:'Mesai Sistemi',p:300,s:'Mesai giriş ve çıkışı, haftalık süre raporu, eksik mesai uyarısı.',f:['Düğmeyle mesai giriş ve çıkışı','Haftalık mesai süresi raporu','Eksik mesai uyarısı']},
- {id:'ekonomi',c:'bot',i:'coin',n:'RP Ekonomi ve Envanter Botu',p:400,s:'Discord içi para, maaş, eşya envanteri ve dükkan.',f:['Discord içi para ve maaş','Eşya envanteri','Dükkan sistemi']},
  {id:'etkinlik',c:'bot',i:'clock',n:'Etkinlik ve Duyuru Botu',p:200,s:'Etkinlik takvimi, katılım listesi, otomatik hatırlatma.',f:['Etkinlik takvimi','Katılım listesi','Otomatik hatırlatma']},
  {id:'rp-baslangic',c:'paket',i:'box',n:'RP Başlangıç Paketi (5 Modül)',p:700,on:1,t:1490,inc:['moderasyon','ticket','whitelist','tempvoice','cekilis'],s:'Moderasyon, Ticket, Whitelist, Özel Oda ve Çekiliş bir arada. Yeni açılan RP sunucusu için eksiksiz altyapı.',f:['Moderasyon Botu: Aktif/Bakım/Restart, Perma Ban, WL Ceza, Rol Geçmişi, sağ tık kayıt ve otomatik moderasyon','Ticket Botu: HTML konuşma dökümü, 1–5 yıldız puanlama, /yetkili-istatistik, 15 dk SLA uyarısı','Whitelist & Çoklu Başvuru: Whitelist, LSPD, EMS, Çete, Yetkili formları ve mülakat odası bildirimi','Özel Oda (Temp Voice): otomatik geçici ses odaları ve kontrol paneli','Çekiliş & Davet Takip: süreli çekilişler ve davet liderlik tablosu','Beş modül tek botta, tek ayar menüsünde']},
  {id:'ekip-paketi',c:'paket',i:'box',n:'Ekip Paketi',p:450,t:600,inc:['ekip','mesai'],s:'Ekip ve Birlik Sistemi ile Mesai Sistemi bir arada.',f:['Ekip ve Birlik Sistemi','Mesai Sistemi']},
@@ -357,7 +360,9 @@ const P = [
  {id:'yetkili-takip',c:'ek',i:'plus',n:'Yetkili Takip',p:200,s:'Yetkili aktiflik ve işlem raporu.',f:['Yetkililerin aktiflik raporu','Kim hangi işlemi yaptı raporu']},
  {id:'kara-liste',c:'ek',i:'plus',n:'Kara Liste Ağı',p:200,s:'Bağlı sunucular arasında ortak yasaklı listesi.',f:['Ağa bağlı sunucularda ortak yasaklı listesi','Kara listedeki kişi katılınca uyarı']},
  {id:'webhook',c:'ek',i:'plus',n:'Webhook Koruması',p:300,s:'İzinsiz webhook oluşturma ve spam engeli.',f:['İzinsiz webhook oluşturmayı engeller','Webhook spamını durdurur']},
- {id:'oyun-entegrasyonu',c:'ek',i:'plus',n:'Oyun Sunucusu Entegrasyonu',p:350,s:'Oyundaki oyuncu sayısı ve sunucu durumu Discord\'da, giriş ve çıkış logu.',f:['Oyuncu sayısı ve sunucu durumu Discord\'da','Oyuna giriş ve çıkış logu']},
+ {id:'oyun-entegrasyonu',c:'ek',i:'plus',n:'Oyun Sunucusu Entegrasyonu',p:350,on:1,s:'QBCore & ESX uyumlu API köprüsü; Discord\'dan oyuna para/eşya aktarımı ve /teslimal sistemi.',
+  f:['QBCore ve ESX frameworklerini otomatik algılayan hazır FiveM Lua scripti (azulabot_bridge)','Sunucuya özel şifreli API anahtarı (/api-kur) ve HTTP REST köprüsü','Discord banka bakiyesini oyun içi banka hesabına aktarma (/oyuna-aktar)','Discord envanterindeki eşyaları oyun içi karaktere gönderme (/oyuna-esya-gonder)','Oyuncu sunucuya girdiğinde otomatik teslimat veya oyun içi /teslimal komutu desteği'],
+  k:[['/api-kur','FiveM sunucusu için API adresi ve benzersiz gizli API anahtarı üretir'],['/oyuna-aktar','Discord banka bakiyesindeki parayı FiveM oyun içi banka hesabına gönderir'],['/oyuna-esya-gonder','Discord envanterindeki eşyayı FiveM karakter envanterine aktarır'],['/teslimal (Oyun İçi)','Oyuncunun FiveM içinde bekleyen Discord ödüllerini ve eşyalarını teslim almasını sağlar']],d:'eco'},
  {id:'reklam-hafta',c:'ek',i:'chat',n:'Reklam (1 hafta)',p:500,once:'1 hafta',s:'Sunucunun tanıtımı bizim topluluk kanalımızda.',f:['Sunucunun tanıtımı topluluk kanalımızda, 1 hafta']},
  {id:'reklam-ay',c:'ek',i:'chat',n:'Reklam (1 ay)',p:1500,once:'1 ay',s:'Sunucunun tanıtımı bizim topluluk kanalımızda.',f:['Sunucunun tanıtımı topluluk kanalımızda, 1 ay']}
 ];
@@ -476,7 +481,12 @@ const DEMO = {
  guard: {h: 'guard-log', m: [
   `${av('S','#3BE3A7')}<div>${who('Sunucu Sahibi',0,'Bugün 18:05')}<div class="cmd">/kalici-backup</div></div>`,
   `${BOT}<div>${who('AzulaBot',1,'Bugün 18:05')}<div class="emb g"><b>🔒 Kalıcı Backup Alındı ve Koruma Altına Alındı!</b><div class="kv"><div><span>Roller</span>24 adet</div><div><span>Kategoriler</span>9 adet</div><div><span>Kanallar</span>42 adet</div></div></div></div>`,
-  `${BOT}<div>${who('AzulaBot',1,'Bugün 18:19')}<div class="emb r"><b>🛡️ Guard · Rol Silme Engellendi & Üyeler Geri Yüklendi!</b><div class="kv"><div><span>İşlemi Yapan</span>@Yetkili#0001</div><div><span>Silinen Rol</span>@LSPD Komiser</div><div><span>Uygulanan İşlem</span>3 yetkili rolü geri alındı</div></div><div class="txt" style="margin-top:8px">Backup üzerinden rol yeniden oluşturuldu ve 6 üyeye otomatik geri dağıtıldı.</div></div></div>`]}
+  `${BOT}<div>${who('AzulaBot',1,'Bugün 18:19')}<div class="emb r"><b>🛡️ Guard · Rol Silme Engellendi & Üyeler Geri Yüklendi!</b><div class="kv"><div><span>İşlemi Yapan</span>@Yetkili#0001</div><div><span>Silinen Rol</span>@LSPD Komiser</div><div><span>Uygulanan İşlem</span>3 yetkili rolü geri alındı</div></div><div class="txt" style="margin-top:8px">Backup üzerinden rol yeniden oluşturuldu ve 6 üyeye otomatik geri dağıtıldı.</div></div></div>`]},
+ eco: {h: 'ekonomi-banka', m: [
+  `${av('A','#7DF9FF')}<div>${who('Arda',0,'Bugün 20:30')}<div class="cmd">/maas-al</div></div>`,
+  `${BOT}<div>${who('AzulaBot',1,'Bugün 20:30')}<div class="emb g"><b>💼 Maaş Ödemesi Yatırıldı</b><div class="txt">• @LSPD Memuru (saatlik): <b>3.500 $</b><br><br><b>Toplam Yatırılan:</b> 3.500 $</div></div></div>`,
+  `${av('A','#7DF9FF')}<div>${who('Arda',0,'Bugün 20:31')}<div class="cmd">/oyuna-aktar miktar:5000</div></div>`,
+  `${BOT}<div>${who('AzulaBot',1,'Bugün 20:31')}<div class="emb g"><b>🎮 Oyuna Para Aktarımı Kuyruğa Alındı</b><div class="txt"><b>5.000 $</b> tutarındaki transfer hazırlandı. Oyun içinde <code>/teslimal</code> yazdığınızda paranız otomatik banka hesabınıza yatacaktır.</div></div></div>`]}
 };
 const msgs = document.getElementById('msgs'), chhead = document.getElementById('chhead');
 const showDemo = k => {
