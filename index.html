@@ -1,73 +1,276 @@
-<!-- AzulaBot Ultimate Paketler Bölümü -->
-<section id="paketler" class="pricing-section">
-  <div class="container">
-    <div class="section-header">
-      <h2>AzulaBot Paketleri</h2>
-      <p>RP sunucularına özel tam kadro <strong>RP Ultimate Paket</strong> ve tüm topluluk/oyun sunucularına uygun <strong>Genel Ultimate Paket</strong> seçenekleri.</p>
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AzulaBot — RP Ultimate & Genel Ultimate Paketler</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --surface: #121826;
+      --surface-2: #182032;
+      --text: #f3f6fb;
+      --muted: #9aa7bd;
+      --accent: #6366f1;
+      --accent-2: #22c55e;
+      --border: rgba(255, 255, 255, 0.09);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    header {
+      padding: 64px 0 32px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      margin-bottom: 12px;
+      letter-spacing: -0.02em;
+    }
+
+    header p {
+      color: var(--muted);
+      max-width: 760px;
+      margin: 0 auto;
+      font-size: 1.05rem;
+    }
+
+    .pricing-section {
+      padding: 24px 0 72px;
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 24px;
+      margin-bottom: 36px;
+    }
+
+    .pricing-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .pricing-card.featured {
+      border-color: rgba(99, 102, 241, 0.65);
+      box-shadow: 0 12px 36px rgba(99, 102, 241, 0.14);
+    }
+
+    .badge {
+      display: inline-block;
+      width: fit-content;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      background: rgba(99, 102, 241, 0.16);
+      color: #a5b4fc;
+    }
+
+    .pricing-card.featured .badge {
+      background: rgba(34, 197, 94, 0.16);
+      color: #86efac;
+    }
+
+    .pricing-card h2 {
+      font-size: 1.55rem;
+    }
+
+    .price {
+      display: flex;
+      align-baseline;
+      gap: 8px;
+    }
+
+    .amount {
+      font-size: 2.25rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .period {
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .sub-pricing {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .sub-pricing strong {
+      color: var(--text);
+    }
+
+    .summary {
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .module-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 4px;
+    }
+
+    .module-list li {
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 0.92rem;
+      color: #dce3ef;
+    }
+
+    .module-list li strong {
+      color: #ffffff;
+    }
+
+    .package-diff {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px;
+    }
+
+    .package-diff h2 {
+      font-size: 1.4rem;
+      margin-bottom: 14px;
+    }
+
+    .package-diff ul {
+      padding-left: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      color: #dce3ef;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>AzulaBot Paketleri</h1>
+      <p>
+        Roleplay sunucuları için 12 modüllü <strong>RP Ultimate Paket</strong> ve tüm topluluk/oyun sunucuları için 10 modüllü <strong>Genel Ultimate Paket</strong> seçenekleri.
+      </p>
     </div>
+  </header>
 
-    <div class="pricing-grid">
-      <!-- RP ULTIMATE PAKET -->
-      <article class="pricing-card featured">
-        <div class="badge">12 Modül · Tam RP Seti</div>
-        <h3>RP ULTIMATE PAKET</h3>
-        <div class="price">
-          <span class="amount">1.550 ₺</span>
-          <span class="period">/ ay</span>
-        </div>
-        <p class="sub-pricing">3 Aylık (%10): <strong>4.185 ₺</strong> (1.395 ₺/ay) · 12 Aylık (%20): <strong>14.880 ₺</strong> (1.240 ₺/ay)</p>
-        <p class="summary">FiveM ve Türk RP sunucuları için moderasyon, güvenlik, destek, başvuru, FiveM köprülü ekonomi, mesai, birlik kadrosu, etkinlik ve ortak kara liste modüllerini bir arada sunar.</p>
+  <main class="pricing-section">
+    <div class="container">
+      <div class="pricing-grid">
+        <!-- RP ULTIMATE PAKET -->
+        <article class="pricing-card featured">
+          <div class="badge">12 Modül · Tam RP Seti</div>
+          <h2>RP ULTIMATE PAKET</h2>
+          <div class="price">
+            <span class="amount">1.550 ₺</span>
+            <span class="period">/ ay</span>
+          </div>
+          <div class="sub-pricing">
+            3 Aylık (%10): <strong>4.185 ₺</strong> (1.395 ₺/ay) · 12 Aylık (%20): <strong>14.880 ₺</strong> (1.240 ₺/ay)
+          </div>
+          <p class="summary">
+            FiveM ve RP sunucuları için moderasyon, güvenlik, destek, başvuru, FiveM köprülü ekonomi, mesai, birlik kadrosu, etkinlik ve ortak kara liste modüllerini kapsar.
+          </p>
+          <ul class="module-list">
+            <li><strong>1. RP Moderasyon Botu:</strong> /aktif, /bakim, /restart, Perma Ban (/banaffi etkisiz), süreli WL cezası, rol geçmişi ve otomasyon.</li>
+            <li><strong>2. Guard &amp; Backup Koruma (v2.0):</strong> Güvenli rol koruması, Tatlı Rüyalar gece modu, Temiz Kurulum ve Kalıcı Backup.</li>
+            <li><strong>3. HTML Transcriptli Ticket Botu:</strong> Konu menüsü, tarayıcıda açılan HTML döküm, 1–5 yıldız değerlendirme ve SLA uyarısı.</li>
+            <li><strong>4. Whitelist &amp; Çoklu Başvuru:</strong> Tek panelde WL, LSPD, EMS, Çete/Ekip ve Yetkili formları ile otomatik rol/isim düzenleme.</li>
+            <li><strong>5. RP Ekonomi &amp; FiveM Köprüsü:</strong> Nakit/banka, maaş, stoklu/rol veren dükkan, envanter ve FiveM QBCore/ESX aktarımı.</li>
+            <li><strong>6. Mesai Sistemi:</strong> Birimlere özel butonlu giriş/çıkış, aktif personel listesi ve haftalık mesai raporları.</li>
+            <li><strong>7. Ekip ve Birlik Sistemi:</strong> Aile, çete, klan ve legal birlikler için kadro ve rütbe yönetimi.</li>
+            <li><strong>8. Etkinlik ve Duyuru Botu:</strong> Katılım listesi ve otomatik başlangıç/15 dk hatırlatıcıları.</li>
+            <li><strong>9. Özel Oda (Temp Voice):</strong> Otomatik geçici ses odaları ve oda içi kontrol paneli.</li>
+            <li><strong>10. Çekiliş &amp; Davet Takip:</strong> Buton katılımlı çekilişler ve davet liderlik tablosu.</li>
+            <li><strong>11. Yetkili Takip:</strong> Ses süresi, mesaj aktifliği ve işlem kaydı raporları.</li>
+            <li><strong>12. Kara Liste Ağı:</strong> Bağlı sunucular arası ortak yasaklı veritabanı ve otomatik giriş koruması.</li>
+          </ul>
+        </article>
 
-        <ul class="module-list">
-          <li><strong>1. RP Moderasyon Botu:</strong> /aktif, /bakim, /restart, Perma Ban (/banaffi etkisiz), süreli WL cezası, rol geçmişi ve otomasyon.</li>
-          <li><strong>2. Guard &amp; Backup Koruma (v2.0):</strong> Güvenli rol koruması, Tatlı Rüyalar gece modu, Temiz Kurulum ve Kalıcı Backup.</li>
-          <li><strong>3. HTML Transcriptli Ticket Botu:</strong> Konu menüsü, tarayıcıda açılan HTML döküm, 1–5 yıldız değerlendirme ve SLA uyarısı.</li>
-          <li><strong>4. Whitelist &amp; Çoklu Başvuru:</strong> Tek panelde WL, LSPD, EMS, Çete/Ekip ve Yetkili formları ile otomatik rol/isim düzenleme.</li>
-          <li><strong>5. RP Ekonomi &amp; FiveM Köprüsü:</strong> Nakit/banka, maaş, stoklu/rol veren dükkan, envanter ve FiveM QBCore/ESX aktarımı.</li>
-          <li><strong>6. Mesai Sistemi:</strong> Birimlere özel butonlu giriş/çıkış, aktif personel listesi ve haftalık mesai raporları.</li>
-          <li><strong>7. Ekip ve Birlik Sistemi:</strong> Aile, çete, klan ve legal birlikler için kadro ve rütbe yönetimi.</li>
-          <li><strong>8. Etkinlik ve Duyuru Botu:</strong> Katılım listesi ve otomatik başlangıç/15 dk hatırlatıcıları.</li>
-          <li><strong>9. Özel Oda (Temp Voice):</strong> Otomatik geçici ses odaları ve oda içi kontrol paneli.</li>
-          <li><strong>10. Çekiliş &amp; Davet Takip:</strong> Buton katılımlı çekilişler ve davet liderlik tablosu.</li>
-          <li><strong>11. Yetkili Takip:</strong> Ses süresi, mesaj aktifliği ve işlem kaydı raporları.</li>
-          <li><strong>12. Kara Liste Ağı (Global Blacklist):</strong> Bağlı sunucular arası ortak yasaklı veritabanı ve otomatik giriş koruması.</li>
+        <!-- GENEL ULTIMATE PAKET -->
+        <article class="pricing-card">
+          <div class="badge">10 Modül · Tüm Sunucular</div>
+          <h2>GENEL ULTIMATE PAKET</h2>
+          <div class="price">
+            <span class="amount">1.350 ₺</span>
+            <span class="period">/ ay</span>
+          </div>
+          <div class="sub-pricing">
+            3 Aylık (%10): <strong>3.645 ₺</strong> (1.215 ₺/ay) · 12 Aylık (%20): <strong>12.960 ₺</strong> (1.080 ₺/ay)
+          </div>
+          <p class="summary">
+            Topluluk, oyun, yayıncı, e-spor ve genel Discord sunucuları için güvenlik, destek, başvuru, ekonomi, mesai, yetkili takip ve kara liste modüllerini içerir.
+          </p>
+          <ul class="module-list">
+            <li><strong>1. Moderasyon &amp; Yönetim:</strong> Perma Ban, süreli rol cezası, rol geçmişi, sağ tık kısayolları ve durum duyuruları.</li>
+            <li><strong>2. Guard &amp; Backup Koruma (v2.0):</strong> Güvenli rol koruması, Tatlı Rüyalar gece modu, Temiz Kurulum ve Kalıcı Backup.</li>
+            <li><strong>3. HTML Transcriptli Ticket Botu:</strong> Konu seçim menüsü, görsel HTML döküm, 1–5 yıldız puanlama ve SLA uyarısı.</li>
+            <li><strong>4. Çoklu Başvuru &amp; Kayıt Merkezi:</strong> Yetkili alım, ekip/klan veya topluluk formları ve otomatik rol/isim düzenleme.</li>
+            <li><strong>5. Ekonomi &amp; Eşya Dükkanı:</strong> Nakit/banka, havale, rol maaşları, stoklu/rol veren dükkan ve liderlik tablosu.</li>
+            <li><strong>6. Mesai &amp; Görev Takip:</strong> Butonlu mesai paneli, canlı aktif listesi ve haftalık süre raporları.</li>
+            <li><strong>7. Özel Oda (Temp Voice):</strong> Otomatik geçici ses odaları ve oda içi kontrol paneli.</li>
+            <li><strong>8. Çekiliş &amp; Davet Takip:</strong> Süreli çekilişler ve davet liderlik tablosu.</li>
+            <li><strong>9. Yetkili Takip:</strong> Yetkililerin ses, mesaj ve işlem raporları.</li>
+            <li><strong>10. Kara Liste Ağı:</strong> Sunucular arası ortak kara liste ve otomatik giriş koruması.</li>
+          </ul>
+        </article>
+      </div>
+
+      <section class="package-diff" aria-label="Paket Farkları">
+        <h2>RP Ultimate Paket ile Genel Ultimate Paket Arasındaki Farklar</h2>
+        <ul>
+          <li><strong>RP'ye Özel Modüller:</strong> RP Ultimate Paket'te <strong>Ekip ve Birlik Sistemi</strong> ile <strong>Etkinlik ve Duyuru Botu</strong> yer alır; Genel Ultimate Paket 10 modülden oluşur.</li>
+          <li><strong>Ekonomi Kapsamı:</strong> RP Ultimate Paket ekonomi modülünü FiveM QBCore/ESX aktarımı ve RP akışlarıyla sunar; Genel Ultimate Paket genel sunucu ekonomisi ve mağaza/dükkan yapısına odaklanır.</li>
+          <li><strong>Fiyat ve Modül Sayısı:</strong> RP Ultimate Paket 12 modül için <strong>1.550 ₺/ay</strong>, Genel Ultimate Paket 10 modül için <strong>1.350 ₺/ay</strong> olarak sunulur.</li>
         </ul>
-      </article>
-
-      <!-- GENEL ULTIMATE PAKET -->
-      <article class="pricing-card">
-        <div class="badge">10 Modül · Tüm Sunucular</div>
-        <h3>GENEL ULTIMATE PAKET</h3>
-        <div class="price">
-          <span class="amount">1.350 ₺</span>
-          <span class="period">/ ay</span>
-        </div>
-        <p class="sub-pricing">3 Aylık (%10): <strong>3.645 ₺</strong> (1.215 ₺/ay) · 12 Aylık (%20): <strong>12.960 ₺</strong> (1.080 ₺/ay)</p>
-        <p class="summary">Topluluk, oyun, yayıncı, e-spor ve genel Discord sunucuları için güvenlik, destek, başvuru, ekonomi, mesai, yetkili takip ve kara liste modüllerini kapsar.</p>
-
-        <ul class="module-list">
-          <li><strong>1. Moderasyon &amp; Yönetim:</strong> Perma Ban, süreli rol cezası, rol geçmişi, sağ tık kısayolları ve durum duyuruları.</li>
-          <li><strong>2. Guard &amp; Backup Koruma (v2.0):</strong> Güvenli rol koruması, Tatlı Rüyalar gece modu, Temiz Kurulum ve Kalıcı Backup.</li>
-          <li><strong>3. HTML Transcriptli Ticket Botu:</strong> Konu seçim menüsü, görsel HTML döküm, 1–5 yıldız puanlama ve SLA uyarısı.</li>
-          <li><strong>4. Çoklu Başvuru &amp; Kayıt Merkezi:</strong> Yetkili alım, ekip/klan veya topluluk formları ve otomatik rol/isim düzenleme.</li>
-          <li><strong>5. Ekonomi &amp; Eşya Dükkanı:</strong> Nakit/banka, havale, rol maaşları, stoklu/rol veren dükkan ve liderlik tablosu.</li>
-          <li><strong>6. Mesai &amp; Görev Takip:</strong> Butonlu mesai paneli, canlı aktif listesi ve haftalık süre raporları.</li>
-          <li><strong>7. Özel Oda (Temp Voice):</strong> Otomatik geçici ses odaları ve oda içi kontrol paneli.</li>
-          <li><strong>8. Çekiliş &amp; Davet Takip:</strong> Süreli çekilişler ve davet liderlik tablosu.</li>
-          <li><strong>9. Yetkili Takip:</strong> Yetkililerin ses, mesaj ve işlem raporları.</li>
-          <li><strong>10. Kara Liste Ağı (Global Blacklist):</strong> Sunucular arası ortak kara liste ve otomatik giriş koruması.</li>
-        </ul>
-      </article>
+      </section>
     </div>
+  </main>
 
-    <!-- İKİ PAKET ARASINDAKİ FARKLAR -->
-    <div class="package-diff">
-      <h3>RP Ultimate Paket ile Genel Ultimate Paket Arasındaki Farklar</h3>
-      <ul>
-        <li><strong>RP'ye Özel Modüller:</strong> <em>RP Ultimate Paket</em>, FiveM/RP yapısına uygun <strong>Ekip ve Birlik Sistemi</strong> ile <strong>Etkinlik ve Duyuru Botu</strong>'nu içerir; <em>Genel Ultimate Paket</em> RP dışı sunucular için 10 modülden oluşur.</li>
-        <li><strong>Ekonomi Kapsamı:</strong> <em>RP Ultimate Paket</em>'te ekonomi modülü FiveM QBCore/ESX aktarım köprüsüyle birlikte sunulurken, <em>Genel Ultimate Paket</em> genel sunucu ekonomisi ve eşya dükkanına odaklanır.</li>
-        <li><strong>Fiyat ve Modül Sayısı:</strong> <em>RP Ultimate Paket</em> 12 modül ile <strong>1.550 ₺/ay</strong>, <em>Genel Ultimate Paket</em> 10 modül ile <strong>1.350 ₺/ay</strong> olarak fiyatlandırılır.</li>
-      </ul>
+  <footer>
+    <div class="container">
+      AzulaBot · Tüm hakları saklıdır.
     </div>
-  </div>
-</section>
+  </footer>
+</body>
+</html>
