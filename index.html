@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AzulaBots · RP sunucuları için Discord botları</title>
-<meta name="description" content="Türk RP ve FiveM sunucuları için Türkçe Discord botları: moderasyon, ticket, whitelist, özel oda, çekiliş, guard & backup, RP ekonomi ve RP paketleri. Kurulumu biz yapıyoruz, botlar 7/24 açık.">
+<meta name="description" content="Türk RP ve FiveM sunucuları için Türkçe Discord botları: moderasyon, ticket, whitelist, özel oda, çekiliş, guard & backup, RP ekonomi, mesai ve RP paketleri. Kurulumu biz yapıyoruz, botlar 7/24 açık.">
 <meta property="og:title" content="AzulaBots · RP sunucuları için Discord botları">
-<meta property="og:description" content="Moderasyon, HTML transcriptli ticket, çoklu whitelist başvurusu, özel oda, çekiliş, Guard & Backup ve RP Ekonomi sistemleri tek pakette. Kurulum bizden, botlar 7/24 açık.">
+<meta property="og:description" content="Moderasyon, HTML transcriptli ticket, çoklu whitelist başvurusu, özel oda, çekiliş, Guard & Backup, RP Ekonomi ve Mesai sistemleri tek pakette. Kurulum bizden, botlar 7/24 açık.">
 <meta name="theme-color" content="#06122A">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='a' x1='0' y1='1' x2='0' y2='0'%3E%3Cstop offset='0' stop-color='%230057FF'/%3E%3Cstop offset='.45' stop-color='%2300C8FF'/%3E%3Cstop offset='1' stop-color='%23C9FFFF'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M50 4C58 24 82 34 82 62C82 83 67 96 50 96C33 96 18 83 18 62C18 47 26 38 33 28C35 41 39 47 45 50C43 35 44 19 50 4Z' fill='url(%23a)'/%3E%3Cpath d='M50 38C56 51 67 57 67 72C67 85 59 91 50 91C41 91 33 85 33 72C33 62 41 56 43 47C45 53 47 55 50 56C49 50 48 44 50 38Z' fill='%23F2FFFF'/%3E%3Crect x='38.5' y='66' width='7' height='12' rx='3.5' fill='%2306204A'/%3E%3Crect x='54.5' y='66' width='7' height='12' rx='3.5' fill='%2306204A'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -220,9 +220,9 @@ footer .tiny{font-size:13px;color:#5F7BA8;margin-top:8px;max-width:60ch}
   <div class="top">
     <div>
       <h1>Türk RP sunucuları için <span>Discord botları</span></h1>
-      <p class="lead">Moderasyon, HTML transcriptli ticket, çoklu whitelist başvurusu, özel oda, çekiliş, Guard &amp; Backup ve RP Ekonomi sistemleri; Türkçe, FiveM topluluklarına göre hazırlanmış. Kurulumu biz yapıyoruz, botlar kendi sunucumuzda 7/24 çalışıyor.</p>
+      <p class="lead">Moderasyon, HTML transcriptli ticket, çoklu whitelist başvurusu, özel oda, çekiliş, Guard &amp; Backup, RP Ekonomi ve Mesai sistemleri; Türkçe, FiveM topluluklarına göre hazırlanmış. Kurulumu biz yapıyoruz, botlar kendi sunucumuzda 7/24 çalışıyor.</p>
       <div class="cta"><a class="btn p" href="#urunler">Ürünleri incele</a><a class="btn g dc" href="https://discord.gg/nB8mu66CQU">Discord'da ticket aç</a></div>
-      <ul class="facts"><li>5 modül tek pakette</li><li>Guard &amp; RP Ekonomi aktif</li><li>12 aylıkta %20 indirim</li></ul>
+      <ul class="facts"><li>5 modül tek pakette</li><li>Guard, Ekonomi &amp; Mesai aktif</li><li>12 aylıkta %20 indirim</li></ul>
     </div>
     <svg class="mascot" viewBox="14 0 72 100" role="img" aria-label="AzulaBots alev maskotu"><use href="#flame"/></svg>
   </div>
@@ -237,6 +237,7 @@ footer .tiny{font-size:13px;color:#5F7BA8;margin-top:8px;max-width:60ch}
       <button class="ch" role="tab" data-d="voice" aria-selected="false"><i>🔊</i>özel-oda<em>Temp Voice</em></button>
       <button class="ch" role="tab" data-d="guard" aria-selected="false"><i>#</i>guard-log<em>Guard</em></button>
       <button class="ch" role="tab" data-d="eco" aria-selected="false"><i>#</i>ekonomi-banka<em>Ekonomi</em></button>
+      <button class="ch" role="tab" data-d="mesai" aria-selected="false"><i>#</i>mesai-takip<em>Mesai</em></button>
     </div>
     <div class="chat">
       <div class="chhead" id="chhead"><span>#</span>mod-log</div>
@@ -346,8 +347,10 @@ const P = [
  {id:'ekonomi',c:'bot',i:'coin',n:'RP Ekonomi, Envanter & FiveM Köprüsü',p:400,on:1,s:'Nakit/banka bakiyesi, saatlik/günlük rol maaşları, eşya dükkanı, envanter ve FiveM (QBCore & ESX) oyun içi aktarım köprüsü dahil.',
   f:['Nakit ve banka hesap yönetimi (/bakiye, /para-yatir, /para-cek) ile oyuncular arası güvenli banka transferi (/para-gonder)','LSPD, EMS, Çete ve VIP rolleri için saatlik veya günlük otomatik maaş tanımlama (/maas-ayarla, /maas-al) ve günlük ödül (/gunluk)','Yönetilebilir eşya dükkanı (/dukkan-ekle, /dukkan-sil): fiyat, stok sınırı ve kullanıldığında otomatik rol verme özelliği','Oyuncu envanteri (/envanter, /kullan) ve sunucu geneli zenginler liderlik tablosu (/zenginler)','FiveM QBCore & ESX API köprüsü dahil (/api-kur): /oyuna-aktar ve /oyuna-esya-gonder ile Discord\'daki para ve eşyaları oyun içi karaktere (/teslimal) gönderme'],
   k:[['/ekonomi-ayar','Para birimi simgesi, başlangıç nakit/banka bakiyesi, günlük ödül ve log kanalını ayarlar'],['/bakiye · /para-yatir · /para-cek · /para-gonder','Hesap bakiyesini görüntüler, nakit-banka arası işlem ve oyuncular arası havale yapar'],['/maas-ayarla · /maas-al · /gunluk','Rollere saatlik/günlük maaş tanımlar, biriken maaşları ve günlük ödülü çeker'],['/dukkan · /dukkan-ekle · /dukkan-sil','Eşya dükkanını listeler, fiyatlı ve stoklu ürünler ekler veya kaldırır'],['/satin-al · /envanter · /kullan','Dükkandan eşya satın alır, çantayı görüntüler ve eşyaları kullanır'],['/api-kur · /oyuna-aktar · /oyuna-esya-gonder','FiveM QBCore/ESX API anahtarı üretir; Discord para ve eşyalarını oyun içi /teslimal kuyruğuna gönderir'],['/ekonomi-yonet · /zenginler','Yetkili bakiye düzenleme işlemleri ve sunucu zenginler sıralaması']],d:'eco'},
+ {id:'mesai',c:'bot',i:'clock',n:'Mesai Sistemi',p:300,on:1,s:'Butonlu mesai giriş/çıkış paneli, canlı aktif personel listesi, haftalık süre raporu ve eksik mesai uyarısı.',
+  f:['LSPD, EMS, Mekanik ve özel ekipler için birim rolüne özel butonlu Mesai Kontrol Paneli (/mesai-panel)','Mesaiye Gir, Mesaiden Çık ve Süremi Gör butonları; bot yeniden başlasa dahi aktif süreler korunur','Şu anda aktif mesaide olan tüm personeli ve görev sürelerini gösteren /mesai-aktif listesi','Haftalık çalışma sürelerini sıralayan /mesai-rapor ve hedef saatin altında kalanları tespit eden /mesai-eksik','Yetkililer için manuel mesai süresi ekleme, aktif mesai sonlandırma ve kayıt sıfırlama (/mesai-yonet)'],
+  k:[['/mesai-ayar','Mesai giriş/çıkış log kanalını ve haftalık zorunlu mesai hedef saatini ayarlar'],['/mesai-panel','Belirtilen birime ve role özel butonlu Mesai Giriş/Çıkış paneli gönderir'],['/mesai-aktif','Şu anda aktif mesaide olan tüm personeli ve görev sürelerini listeler'],['/mesai-rapor','Personellerin haftalık toplam mesai sürelerini sıralı rapor halinde gösterir'],['/mesai-eksik','Seçilen birim rolünde haftalık hedef saati doldurmayan personeli listeler'],['/mesai-yonet','Personelin mesai süresine dakika ekler, açık mesaisini kapatır veya sıfırlar']],d:'mesai'},
  {id:'ekip',c:'bot',i:'list',n:'Ekip ve Birlik Sistemi',p:300,s:'Aile, çete ve legal birimler için üyelik, rütbe ve kadro yönetimi.',f:['Aile, çete ve legal birimler için ayrı ekipler','Üyelik ve rütbe yönetimi','Güncel kadro listesi']},
- {id:'mesai',c:'bot',i:'clock',n:'Mesai Sistemi',p:300,s:'Mesai giriş ve çıkışı, haftalık süre raporu, eksik mesai uyarısı.',f:['Düğmeyle mesai giriş ve çıkışı','Haftalık mesai süresi raporu','Eksik mesai uyarısı']},
  {id:'etkinlik',c:'bot',i:'clock',n:'Etkinlik ve Duyuru Botu',p:200,s:'Etkinlik takvimi, katılım listesi, otomatik hatırlatma.',f:['Etkinlik takvimi','Katılım listesi','Otomatik hatırlatma']},
  {id:'rp-baslangic',c:'paket',i:'box',n:'RP Başlangıç Paketi (5 Modül)',p:700,on:1,t:1490,inc:['moderasyon','ticket','whitelist','tempvoice','cekilis'],s:'Moderasyon, Ticket, Whitelist, Özel Oda ve Çekiliş bir arada. Yeni açılan RP sunucusu için eksiksiz altyapı.',f:['Moderasyon Botu: Aktif/Bakım/Restart, Perma Ban, WL Ceza, Rol Geçmişi, sağ tık kayıt ve otomatik moderasyon','Ticket Botu: HTML konuşma dökümü, 1–5 yıldız puanlama, /yetkili-istatistik, 15 dk SLA uyarısı','Whitelist & Çoklu Başvuru: Whitelist, LSPD, EMS, Çete, Yetkili formları ve mülakat odası bildirimi','Özel Oda (Temp Voice): otomatik geçici ses odaları ve kontrol paneli','Çekiliş & Davet Takip: süreli çekilişler ve davet liderlik tablosu','Beş modül tek botta, tek ayar menüsünde']},
  {id:'ekip-paketi',c:'paket',i:'box',n:'Ekip Paketi',p:450,t:600,inc:['ekip','mesai'],s:'Ekip ve Birlik Sistemi ile Mesai Sistemi bir arada.',f:['Ekip ve Birlik Sistemi','Mesai Sistemi']},
@@ -483,7 +486,10 @@ const DEMO = {
   `${av('A','#7DF9FF')}<div>${who('Arda',0,'Bugün 20:30')}<div class="cmd">/maas-al</div></div>`,
   `${BOT}<div>${who('AzulaBot',1,'Bugün 20:30')}<div class="emb g"><b>💼 Maaş Ödemesi Yatırıldı</b><div class="txt">• @LSPD Memuru (saatlik): <b>3.500 $</b><br><br><b>Toplam Yatırılan:</b> 3.500 $</div></div></div>`,
   `${av('A','#7DF9FF')}<div>${who('Arda',0,'Bugün 20:31')}<div class="cmd">/oyuna-aktar miktar:5000</div></div>`,
-  `${BOT}<div>${who('AzulaBot',1,'Bugün 20:31')}<div class="emb g"><b>🎮 Oyuna Para Aktarımı Kuyruğa Alındı</b><div class="txt"><b>5.000 $</b> tutarındaki transfer hazırlandı. Oyun içinde <code>/teslimal</code> yazdığınızda paranız otomatik banka hesabınıza yatacaktır.</div></div></div>`]}
+  `${BOT}<div>${who('AzulaBot',1,'Bugün 20:31')}<div class="emb g"><b>🎮 Oyuna Para Aktarımı Kuyruğa Alındı</b><div class="txt"><b>5.000 $</b> tutarındaki transfer hazırlandı. Oyun içinde <code>/teslimal</code> yazdığınızda paranız otomatik banka hesabınıza yatacaktır.</div></div></div>`]},
+ mesai: {h: 'mesai-takip', m: [
+  `${BOT}<div>${who('AzulaBot',1,'Bugün 19:00')}<div class="emb"><b>⏱️ LSPD · Mesai Kontrol Paneli</b><div class="txt">Göreve başlarken <b>Mesaiye Gir</b>, ayrılırken <b>Mesaiden Çık</b> butonunu kullanın.</div><div class="dbtn"><span class="gr">🟢 Mesaiye Gir</span><span class="rd">🔴 Mesaiden Çık</span><span>📊 Süremi Gör</span></div></div></div>`,
+  `${BOT}<div>${who('AzulaBot',1,'Bugün 21:45')}<div class="emb r"><b>🔴 Mesai Çıkışı · @Arda</b><div class="kv"><div><span>Birim</span>LSPD</div><div><span>Bu Oturum</span>2 sa 45 dk</div><div><span>Haftalık Toplam</span>11 sa 20 dk</div></div></div></div>`]}
 };
 const msgs = document.getElementById('msgs'), chhead = document.getElementById('chhead');
 const showDemo = k => {
