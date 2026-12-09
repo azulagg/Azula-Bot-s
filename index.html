@@ -13,12 +13,6 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-/* VOICE occasion: a night poster for a young Turkish RP bot brand, confident and friendly
-   IDEA the customer's own Discord server, with AzulaBot already working inside it
-   PICTURE a large live chat window: channels are the products, messages show the bot doing the job; the flame mascot glows beside the title
-   COLOUR fixed night palette: navy #06122A ground, ice cyan #00C8FF lead, deep blue #0057FF support, white-hot core #E9FFFF accent
-   TYPE Inter 900 display (logo lettering) + Inter text
-   LAYOUT laptop: title band with mascot at right, chat window full content width beneath; phone: title, window, then sections stacked */
 :root{color-scheme:dark;--bg:#06122A;--bg2:#0A1A38;--panel:#0E2246;--panel2:#12295300;--line:#1D3769;--ink:#E9F6FF;--mute:#9DB4D6;--ice:#00C8FF;--deep:#0057FF;--core:#C9FFFF;--soon:#8AA2C8;--ok:#3BE3A7;--red:#FF6B81}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
@@ -37,7 +31,6 @@ p{margin:0}
 .btn.p{background:linear-gradient(180deg,#36D8FF,#0A84FF);color:#031331}
 .btn.g{background:transparent;border-color:#2C4C86;color:var(--ink)}
 .btn.g:hover{background:#0E2246}
-/* nav */
 nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid #12264d}
 nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;font-size:21px;letter-spacing:-.02em}
@@ -46,7 +39,6 @@ nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);fl
 .links a{text-decoration:none;color:var(--mute);font-weight:600;padding:10px 12px;border-radius:8px}
 .links a:hover{color:var(--ink);background:#0E2246}
 nav .btn{min-height:42px;padding:0 16px}
-/* hero */
 .hero{background:radial-gradient(1100px 520px at 78% 0%,#0B2D63 0%,transparent 70%),var(--bg);padding-bottom:0}
 .top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:center}
 .hero h1{font-size:clamp(38px,5.6vw,68px);max-width:15ch}
@@ -58,7 +50,6 @@ nav .btn{min-height:42px;padding:0 16px}
 .mascot{width:clamp(150px,20vw,250px);filter:drop-shadow(0 0 28px #00c8ff88)}
 .mascot .f{transform-origin:50% 95%;animation:flick 3.2s ease-in-out infinite}
 @keyframes flick{50%{transform:scale(1.035,.97)}}
-/* demo window */
 .win{margin-top:40px;border:1px solid var(--line);border-radius:16px 16px 0 0;border-bottom:0;background:#0B1A36;display:grid;grid-template-columns:255px minmax(0,1fr);min-height:470px;overflow:hidden;box-shadow:0 -10px 60px #0057ff33}
 .side{background:#081530;border-right:1px solid var(--line);padding:14px 10px}
 .srv{font-weight:800;padding:6px 10px 14px;border-bottom:1px solid var(--line);margin-bottom:10px;display:flex;justify-content:space-between;gap:8px}
@@ -94,14 +85,12 @@ nav .btn{min-height:42px;padding:0 16px}
 @media (prefers-reduced-motion:no-preference){.msgs.anim .m{animation:pop .45s both}@keyframes pop{from{opacity:0;transform:translateY(8px)}}}
 @media (prefers-reduced-motion:reduce){.mascot .f{animation:none}html{scroll-behavior:auto}}
 .note{font-size:13px;color:#6F88B2;padding:0 20px 14px}
-/* why */
 .why{background:var(--bg2)}
 .grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 36px;margin-top:36px}
 .pt h3{font-size:18px;margin:12px 0 6px}
 .pt p{color:var(--mute)}
 .ico{width:44px;height:44px;border-radius:12px;background:#0F2A57;display:grid;place-items:center;color:var(--ice)}
 .ico svg{width:24px;height:24px}
-/* products */
 .head{display:flex;flex-wrap:wrap;gap:20px;align-items:end;justify-content:space-between}
 .head p{color:var(--mute);margin-top:10px;max-width:60ch}
 .bar{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;margin:30px 0 22px}
@@ -125,7 +114,6 @@ nav .btn{min-height:42px;padding:0 16px}
 .sub{font-size:13px;color:#7F98C0}
 .more{font-weight:700;color:var(--ice);font-size:15px}
 .card.soon .price strong{color:#BFD0EA}
-/* compare */
 .scroll{overflow-x:auto}
 table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:center;white-space:nowrap}
@@ -137,12 +125,10 @@ td.n{color:#3A537F}
 tfoot td{font-weight:800;border:0}
 tr.hl td{background:#0C2049}
 .cmp{margin-top:30px;background:#0A1A38;border:1px solid var(--line);border-radius:16px;padding:8px}
-/* steps */
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:34px;counter-reset:s}
 .step{background:linear-gradient(180deg,#0E2550,#0A1A38);border:1px solid var(--line);border-radius:16px;padding:22px}
 .step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--ice);color:#04122E;font-weight:900;margin-bottom:14px}
 .step p{color:var(--mute);margin-top:8px}
-/* faq */
 .faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:40px}
 details{border-bottom:1px solid var(--line)}
 summary{cursor:pointer;font-weight:700;font-size:17px;padding:18px 32px 18px 0;list-style:none;position:relative}
@@ -150,7 +136,6 @@ summary::-webkit-details-marker{display:none}
 summary::after{content:"+";position:absolute;right:4px;top:14px;font-size:24px;color:var(--ice);font-weight:500}
 details[open] summary::after{content:"−"}
 details p{color:var(--mute);padding:0 0 18px}
-/* final */
 .final{background:linear-gradient(120deg,#0057FF,#00A8E8);color:#fff}
 .final .wrap{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
 .final p{opacity:.9;margin-top:10px;font-size:18px}
@@ -159,7 +144,6 @@ footer{background:#040C1E;color:var(--mute);font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between}
 footer a{text-decoration:none;font-weight:600}
 footer .tiny{font-size:13px;color:#5F7BA8;margin-top:8px;max-width:60ch}
-/* product sheet */
 .sheet{position:fixed;inset:0;z-index:50;background:#030a1acc;display:none;overflow-y:auto;padding:24px 16px}
 .sheet.open{display:block}
 .pane{max-width:920px;margin:0 auto;background:#0A1A38;border:1px solid var(--line);border-radius:20px;overflow:hidden}
@@ -220,9 +204,9 @@ footer .tiny{font-size:13px;color:#5F7BA8;margin-top:8px;max-width:60ch}
   <div class="top">
     <div>
       <h1>Türk RP sunucuları için <span>Discord botları</span></h1>
-      <p class="lead">Moderasyon, HTML transcriptli ticket, çoklu whitelist başvurusu, özel oda, çekiliş, Guard &amp; Backup, RP Ekonomi ve Mesai sistemleri; Türkçe, FiveM topluluklarına göre hazırlanmış. Kurulumu biz yapıyoruz, botlar kendi sunucumuzda 7/24 çalışıyor.</p>
+      <p class="lead">Moderasyon, HTML transcriptli ticket, çoklu whitelist başvurusu, özel oda, çekiliş, Guard &amp; Backup (810 ms müdahale), RP Ekonomi ve Mesai sistemleri; Türkçe, FiveM topluluklarına göre hazırlanmış. Kurulumu biz yapıyoruz, botlar kendi sunucumuzda 7/24 çalışıyor.</p>
       <div class="cta"><a class="btn p" href="#urunler">Ürünleri incele</a><a class="btn g dc" href="https://discord.gg/nB8mu66CQU">Discord'da ticket aç</a></div>
-      <ul class="facts"><li>5 modül tek pakette</li><li>Guard, Ekonomi &amp; Mesai aktif</li><li>12 aylıkta %20 indirim</li></ul>
+      <ul class="facts"><li>5 modül tek pakette</li><li>Guard v2, Ekonomi &amp; Mesai aktif</li><li>12 aylıkta %20 indirim</li></ul>
     </div>
     <svg class="mascot" viewBox="14 0 72 100" role="img" aria-label="AzulaBots alev maskotu"><use href="#flame"/></svg>
   </div>
@@ -235,7 +219,7 @@ footer .tiny{font-size:13px;color:#5F7BA8;margin-top:8px;max-width:60ch}
       <button class="ch" role="tab" data-d="ticket" aria-selected="false"><i>#</i>ticket-0042<em>Ticket</em></button>
       <button class="ch" role="tab" data-d="wl" aria-selected="false"><i>#</i>whitelist-inceleme<em>Başvuru</em></button>
       <button class="ch" role="tab" data-d="voice" aria-selected="false"><i>🔊</i>özel-oda<em>Temp Voice</em></button>
-      <button class="ch" role="tab" data-d="guard" aria-selected="false"><i>#</i>guard-log<em>Guard</em></button>
+      <button class="ch" role="tab" data-d="guard" aria-selected="false"><i>#</i>guard-log<em>Guard v2</em></button>
       <button class="ch" role="tab" data-d="eco" aria-selected="false"><i>#</i>ekonomi-banka<em>Ekonomi</em></button>
       <button class="ch" role="tab" data-d="mesai" aria-selected="false"><i>#</i>mesai-takip<em>Mesai</em></button>
     </div>
@@ -319,7 +303,6 @@ footer .tiny{font-size:13px;color:#5F7BA8;margin-top:8px;max-width:60ch}
 
 <script>
 {
-// ▼ Discord davet bağlantını buraya yaz (tek yer):
 const DAVET = "https://discord.gg/nB8mu66CQU";
 
 document.querySelectorAll('.dc').forEach(a => { a.href = DAVET; a.target = '_blank'; a.rel = 'noopener'; });
@@ -341,9 +324,9 @@ const P = [
  {id:'cekilis',c:'bot',i:'gift',n:'Çekiliş & Davet Takip Sistemi',p:200,on:1,s:'Tek tıkla katılımlı süreli çekilişler ve sunucu davet liderlik tablosu.',
   f:['Buton katılımlı süreli çekilişler; anlık katılımcı sayacı ve süre bitiminde otomatik kazanan seçimi','Sunucuya katılan üyelerin hangi davet bağlantısıyla geldiğini otomatik takip etme','Açılış ve davet etkinlikleri için ilk 10 davetçi liderlik tablosu'],
   k:[['/cekilis baslat','Ödül, süre (dakika) ve kazanan sayısını belirleyerek çekiliş başlatır'],['/cekilis davetlerim','Kişinin toplam geçerli davet sayısını gösterir'],['/cekilis davet-siralama','En çok üye davet eden ilk 10 kişiyi listeler']]},
- {id:'guard',c:'bot',i:'shield',n:'Guard & Backup Koruma Botu',p:400,on:1,s:'Kanal, rol, özel URL, webhook ve bot koruması; güncel & kalıcı backup ile tek komutla geri kurulum.',
-  f:['Gerçek zamanlı sunucu koruması: izinsiz kanal, kategori ve rol silme/açma/düzenleme işlemlerini anında geri alır','Özel URL (vanity URL), sunucu adı, ikon, webhook, sağ tık ban ve izinsiz bot ekleme saldırılarını engeller','Yetkiyi kötüye kullanan yetkilinin tüm rollerini otomatik geri alır ve log kanalına bildirir','Güncel Backup (/backup) ve tekrar alınana kadar silinmeyen Kalıcı Backup (/kalici-backup) sistemi','Tek komutla silinen rolü üyeleriyle birlikte (/rol-kur) veya tüm kategorileri/kanalları (/kanal-kur-sunucu) geri yükleme','Sunucu sahibine özel güvenli liste (/guvenli), izinli link (/guvenli-link) ve kanal bazlı Chat Safe muafiyeti'],
-  k:[['/guard kur · kapat · durum','Guard koruma sistemini aktif eder, log kanalını ayarlar ve ilk yedeği alır'],['/backup · /backup-goster · /guncel-backup-kur','Güncel sunucu yedeği alır, detaylarını gösterir ve eksik rol/kanalları kurar'],['/kalici-backup · /kalici-backup-goster · /kalici-backup-kur','Silinmeyen kalıcı yedek alır ve sunucuyu kalıcı yedekten geri yükler'],['/rol-kur · /rol-kur-sunucu','Yedekten tek bir rolü (üyeleriyle) veya tüm rolleri geri kurar'],['/kanal-kur · /kanal-kur-kalici · /kanal-kur-sunucu','Güncel veya kalıcı yedekten kanal ve kategorileri izinleriyle kurar'],['/guvenli · /guvenli-bilgilendirme','Güvenli listeye kişi/rol ekler, çıkarır ve kuralları görüntüler'],['/guvenli-link · /chat-safe','Reklam koruması için izinli alan adlarını ve muaf kanalları yönetir']],d:'guard'},
+ {id:'guard',c:'bot',i:'shield',n:'Guard & Backup Koruma Botu (v2)',p:400,on:1,s:'810 ms median müdahale hızı, Güvenli Rol Koruması, Tatlı Rüyalar gece modu ve Temiz Kurulum backup.',
+  f:['810 ms median müdahale hızı (120+ gerçek saldırı testinde ölçülmüş); işlem tarihi kontrolü ve boost düşmesi koruması','Güvenli Rol Sistemi (/guvenli-rol): @everyone ve işaretlenen kritik rollerin izinleri değiştiğinde işlemi yapan anında banlanır ve rol eski haline getirilir','Tatlı Rüyalar Gece Modu (/tatli-ruyalar): 00:00–07:00 arası Yönetici, Rol/Kanal Yönet izinlerini otomatik kapatır, sabah geri açar','Temiz Kurulum (/temiz-kur): saldırı sırasında açılan yedek dışı kanal ve rolleri otomatik temizleyip sunucuyu yedeğe döndürür','Güncel Backup (/backup) ve silinmeyen Kalıcı Backup (/kalici-backup) ile tek komutla rol/kanal geri yükleme','Sunucu sahibine özel güvenli liste (/guvenli), izinli link (/guvenli-link) ve kanal bazlı Chat Safe muafiyeti'],
+  k:[['/guard kur · kapat · durum','Guard koruma sistemini aktif eder, log kanalını ayarlar ve ilk yedeği alır'],['/guvenli-rol','İzin değişikliğinde anında ban + geri yükleme uygulanan güvenli rolleri yönetir'],['/tatli-ruyalar','Gece belirlenen saatlerde kritik yetkileri otomatik kapatıp sabah geri açar'],['/temiz-kur','Saldırı sırasında açılan yedek dışı kanal ve rolleri temizleyip sunucuyu yedeğe döndürür'],['/backup · /kalici-backup · /guncel-backup-kur','Güncel veya kalıcı sunucu yedeği alır ve tüm rol/kanalları geri yükler'],['/rol-kur · /kanal-kur','Yedekten tek bir rolü (üyeleriyle) veya kanalları izinleriyle geri kurar'],['/guvenli · /guvenli-link · /chat-safe','Güvenli listeyi, izinli alan adlarını ve muaf kanalları yönetir']],d:'guard'},
  {id:'ekonomi',c:'bot',i:'coin',n:'RP Ekonomi, Envanter & FiveM Köprüsü',p:400,on:1,s:'Nakit/banka bakiyesi, saatlik/günlük rol maaşları, eşya dükkanı, envanter ve FiveM (QBCore & ESX) oyun içi aktarım köprüsü dahil.',
   f:['Nakit ve banka hesap yönetimi (/bakiye, /para-yatir, /para-cek) ile oyuncular arası güvenli banka transferi (/para-gonder)','LSPD, EMS, Çete ve VIP rolleri için saatlik veya günlük otomatik maaş tanımlama (/maas-ayarla, /maas-al) ve günlük ödül (/gunluk)','Yönetilebilir eşya dükkanı (/dukkan-ekle, /dukkan-sil): fiyat, stok sınırı ve kullanıldığında otomatik rol verme özelliği','Oyuncu envanteri (/envanter, /kullan) ve sunucu geneli zenginler liderlik tablosu (/zenginler)','FiveM QBCore & ESX API köprüsü dahil (/api-kur): /oyuna-aktar ve /oyuna-esya-gonder ile Discord\'daki para ve eşyaları oyun içi karaktere (/teslimal) gönderme'],
   k:[['/ekonomi-ayar','Para birimi simgesi, başlangıç nakit/banka bakiyesi, günlük ödül ve log kanalını ayarlar'],['/bakiye · /para-yatir · /para-cek · /para-gonder','Hesap bakiyesini görüntüler, nakit-banka arası işlem ve oyuncular arası havale yapar'],['/maas-ayarla · /maas-al · /gunluk','Rollere saatlik/günlük maaş tanımlar, biriken maaşları ve günlük ödülü çeker'],['/dukkan · /dukkan-ekle · /dukkan-sil','Eşya dükkanını listeler, fiyatlı ve stoklu ürünler ekler veya kaldırır'],['/satin-al · /envanter · /kullan','Dükkandan eşya satın alır, çantayı görüntüler ve eşyaları kullanır'],['/api-kur · /oyuna-aktar · /oyuna-esya-gonder','FiveM QBCore/ESX API anahtarı üretir; Discord para ve eşyalarını oyun içi /teslimal kuyruğuna gönderir'],['/ekonomi-yonet · /zenginler','Yetkili bakiye düzenleme işlemleri ve sunucu zenginler sıralaması']],d:'eco'},
@@ -360,8 +343,12 @@ const P = [
  {id:'bagis-sitesi',c:'site',i:'globe',n:'Bağış Sitesi',p:650,k0:1500,s:'Bağış paketleri, ödeme sonrası otomatik Discord rolü.',f:['Bağış paketleri sayfası','Ödemeden sonra otomatik Discord rolü']},
  {id:'full-site',c:'site',i:'globe',n:'Full Site',p:900,k0:1800,s:'Tanıtım + bağış + Discord girişli yetkili paneli.',f:['Tanıtım sayfası','Bağış sistemi','Discord ile giriş yapılan yetkili paneli']},
  {id:'ozellestirme',c:'ek',i:'plus',n:'Özelleştirme',p:100,on:1,s:'Botuna özel komut, metin ve görünüm ayarları.',f:['Özel komut ekleme','Mesaj ve panel metinlerini sunucuna göre yazma','Renk ve görünüm ayarları','Özel Bot Talebi ticketı ile istenir']},
- {id:'yetkili-takip',c:'ek',i:'plus',n:'Yetkili Takip',p:200,s:'Yetkili aktiflik ve işlem raporu.',f:['Yetkililerin aktiflik raporu','Kim hangi işlemi yaptı raporu']},
- {id:'kara-liste',c:'ek',i:'plus',n:'Kara Liste Ağı',p:200,s:'Bağlı sunucular arasında ortak yasaklı listesi.',f:['Ağa bağlı sunucularda ortak yasaklı listesi','Kara listedeki kişi katılınca uyarı']},
+ {id:'yetkili-takip',c:'ek',i:'plus',n:'Yetkili Takip',p:200,on:1,s:'Yetkililerin ses süresi, mesaj aktifliği ve işlem raporu.',
+  f:['Yetkililerin ses kanalında geçirdiği dakikayı ve mesaj aktifliğini otomatik kaydetme','Uygulanan ban, mute, kayıt ve ticket işlemlerini personel bazında sayma','Haftalık ve genel yetkili performans sıralaması (/yetkili-rapor) ve kişi bazlı detay kartı (/yetkili-detay)'],
+  k:[['/yetkili-rapor','Tüm yetkililerin ses süresi, mesaj sayısı ve işlem raporunu listeler'],['/yetkili-detay','Seçilen yetkilinin performans istatistiklerini gösterir'],['/yetkili-rapor-sifirla','Yeni dönem için yetkili aktiflik sayaçlarını sıfırlar']]},
+ {id:'kara-liste',c:'ek',i:'plus',n:'Kara Liste Ağı',p:200,on:1,s:'Bağlı sunucular arasında ortak yasaklı listesi ve otomatik katılım koruması.',
+  f:['AzulaBot ağına bağlı sunucular arasında ortak yasaklı (Global Blacklist) veritabanı','Hile veya saldırı yapan kişileri kanıt ve sebep kaydıyla ortak ağa ekleme (/karaliste-ekle)','Kara listedeki kişi sunucuya katıldığı anda yetkili kanalına uyarı ve isteğe bağlı otomatik ban'],
+  k:[['/karaliste-ayar','Kara liste log kanalını ve otomatik yasaklama ayarını yapılandırır'],['/karaliste-ekle · /karaliste-kaldir','Ortak kara liste ağına kanıtlı kayıt ekler veya kaldırır'],['/karaliste-sorgu','Bir Discord ID\'sinin kara listede olup olmadığını sorgular']]},
  {id:'webhook',c:'ek',i:'plus',n:'Webhook Koruması',p:300,s:'İzinsiz webhook oluşturma ve spam engeli.',f:['İzinsiz webhook oluşturmayı engeller','Webhook spamını durdurur']},
  {id:'reklam-hafta',c:'ek',i:'chat',n:'Reklam (1 hafta)',p:500,once:'1 hafta',s:'Sunucunun tanıtımı bizim topluluk kanalımızda.',f:['Sunucunun tanıtımı topluluk kanalımızda, 1 hafta']},
  {id:'reklam-ay',c:'ek',i:'chat',n:'Reklam (1 ay)',p:1500,once:'1 ay',s:'Sunucunun tanıtımı bizim topluluk kanalımızda.',f:['Sunucunun tanıtımı topluluk kanalımızda, 1 ay']}
@@ -404,7 +391,6 @@ document.getElementById('per').addEventListener('click', e => {
 });
 renderCards();
 
-// paket karşılaştırma
 const packs = P.filter(x => x.c === 'paket'), bots = P.filter(x => x.c === 'bot');
 document.getElementById('cmp').innerHTML =
   `<thead><tr><th>Bot / Modül</th>${packs.map(p => `<th>${p.n}<small>${p.on ? 'Satışta' : 'Yakında'}</small></th>`).join('')}</tr></thead><tbody>` +
@@ -413,7 +399,6 @@ document.getElementById('cmp').innerHTML =
   `<tr class="hl"><td>Tek tek alırsan</td>${packs.map(p => `<td><s>${tl(p.t)}</s></td>`).join('')}</tr>` +
   `<tr class="hl"><td><b>Paket fiyatı (aylık)</b></td>${packs.map(p => `<td><b>${tl(p.p)}</b></td>`).join('')}</tr></tbody>`;
 
-// ürün sayfası
 const sheet = document.getElementById('sheet'), pane = document.getElementById('pane');
 let lastFocus = null;
 const openProduct = id => {
@@ -455,7 +440,6 @@ sheet.addEventListener('click', e => {
 addEventListener('keydown', e => { if (e.key === 'Escape' && sheet.classList.contains('open')) location.hash = 'urunler'; });
 addEventListener('hashchange', route);
 
-// demo sohbet
 const BOT = `<div class="av bot"><svg width="22" height="28"><use href="#flame"/></svg></div>`;
 const av = (t, c) => `<div class="av" style="background:${c}">${t}</div>`;
 const who = (n, b, t) => `<div class="who">${n}${b ? '<span class="tag">BOT</span>' : ''}<time>${t}</time></div>`;
@@ -479,9 +463,9 @@ const DEMO = {
   `${BOT}<div>${who('AzulaBot',1,'Bugün 20:10')}<div class="emb"><b>🔊 Özel Ses Odası Kontrol Paneli</b><div class="txt">Oda Sahibi: @Arda<br>Aşağıdaki butonlarla odanı yönetebilirsin:</div><div class="dbtn"><span class="rd">🔒 Kilitle</span><span class="gr">🔓 Kilidi Aç</span><span class="b">👥 Limit Koy</span><span>✏️ İsim Değiştir</span></div></div></div>`,
   `${av('A','#7DF9FF')}<div>${who('Arda',0,'Bugün 20:11')}<div class="txt">Oda limitini 4 kişi olarak ayarladı ve odayı kilitledi.</div></div>`]},
  guard: {h: 'guard-log', m: [
-  `${av('S','#3BE3A7')}<div>${who('Sunucu Sahibi',0,'Bugün 18:05')}<div class="cmd">/kalici-backup</div></div>`,
-  `${BOT}<div>${who('AzulaBot',1,'Bugün 18:05')}<div class="emb g"><b>🔒 Kalıcı Backup Alındı ve Koruma Altına Alındı!</b><div class="kv"><div><span>Roller</span>24 adet</div><div><span>Kategoriler</span>9 adet</div><div><span>Kanallar</span>42 adet</div></div></div></div>`,
-  `${BOT}<div>${who('AzulaBot',1,'Bugün 18:19')}<div class="emb r"><b>🛡️ Guard · Rol Silme Engellendi & Üyeler Geri Yüklendi!</b><div class="kv"><div><span>İşlemi Yapan</span>@Yetkili#0001</div><div><span>Silinen Rol</span>@LSPD Komiser</div><div><span>Uygulanan İşlem</span>3 yetkili rolü geri alındı</div></div><div class="txt" style="margin-top:8px">Backup üzerinden rol yeniden oluşturuldu ve 6 üyeye otomatik geri dağıtıldı.</div></div></div>`]},
+  `${av('S','#3BE3A7')}<div>${who('Sunucu Sahibi',0,'Bugün 00:00')}<div class="cmd">/tatli-ruyalar durum:True</div></div>`,
+  `${BOT}<div>${who('AzulaBot',1,'Bugün 00:00')}<div class="emb g"><b>🌙 Tatlı Rüyalar Gece Koruması · Aktif</b><div class="txt">00:00 - 07:00 arasında kritik rol izinleri kilitlendi; sabah otomatik geri açılacak.</div></div></div>`,
+  `${BOT}<div>${who('AzulaBot',1,'Bugün 02:14')}<div class="emb r"><b>🛡️ Güvenli Rol Koruması · 810 ms Müdahale!</b><div class="kv"><div><span>İşlemi Yapan</span>@Saldirgan</div><div><span>Hedef Rol</span>@everyone / @LSPD</div><div><span>Sonuç</span>Anında Ban + İzinler İade</div></div></div></div>`]},
  eco: {h: 'ekonomi-banka', m: [
   `${av('A','#7DF9FF')}<div>${who('Arda',0,'Bugün 20:30')}<div class="cmd">/maas-al</div></div>`,
   `${BOT}<div>${who('AzulaBot',1,'Bugün 20:30')}<div class="emb g"><b>💼 Maaş Ödemesi Yatırıldı</b><div class="txt">• @LSPD Memuru (saatlik): <b>3.500 $</b><br><br><b>Toplam Yatırılan:</b> 3.500 $</div></div></div>`,
